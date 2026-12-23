@@ -8,12 +8,12 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="BETANCOURT Propiedades — Corredora de Propiedades">
 <meta property="og:description" content="Casas, parcelas, terrenos y arriendos en la Región Metropolitana, con asesoría personalizada de principio a fin.">
-<meta name="theme-color" content="#082024">
+<meta name="theme-color" content="#f7f6f2">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
   --plan:#082024;
@@ -93,7 +93,6 @@ h2 em,h1 em{font-style:normal;color:var(--teal-deep)}
 
 /* ---------- HERO: plano de loteo en vivo ---------- */
 .hero{position:relative;background:var(--plan);color:var(--on-dark);overflow:hidden;isolation:isolate}
-.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,32,36,.94) 0%,rgba(8,32,36,.78) 38%,rgba(8,32,36,.15) 70%,rgba(8,32,36,.35) 100%),linear-gradient(0deg,rgba(8,32,36,.9) 0%,transparent 30%)}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;min-height:min(calc(100svh - 68px),860px);padding-block:56px 88px}
 .hero .eyebrow{color:var(--teal-2)}
@@ -114,36 +113,11 @@ h2 em,h1 em{font-style:normal;color:var(--teal-deep)}
 .lote img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px}
 .lote figcaption{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 6px 4px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--on-dark-muted)}
 .lote figcaption b{color:var(--teal-2);font-weight:500}
-.lote .esquina{position:absolute;width:18px;height:18px;border-color:var(--teal-2);border-style:solid;border-width:0}
-.lote .e1{top:-6px;left:-6px;border-top-width:2px;border-left-width:2px}
-.lote .e2{top:-6px;right:-6px;border-top-width:2px;border-right-width:2px}
-.lote .e3{bottom:-6px;left:-6px;border-bottom-width:2px;border-left-width:2px}
-.lote .e4{bottom:-6px;right:-6px;border-bottom-width:2px;border-right-width:2px}
-.hud{position:absolute;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--on-dark-muted);text-transform:uppercase;pointer-events:none}
-.hud-coord{top:22px;right:24px;text-align:right}
-.hud-coord i{font-style:normal;color:var(--teal-2)}
-.hud-escala{bottom:24px;left:24px;display:flex;align-items:center;gap:10px}
-.hud-escala span{display:block;width:90px;height:8px;border:1px solid var(--on-dark-muted);border-top:0;background:linear-gradient(90deg,var(--on-dark-muted) 50%,transparent 50%) bottom/100% 3px no-repeat}
-.hud-norte{bottom:18px;right:24px;display:flex;flex-direction:column;align-items:center;gap:2px}
-.hud-norte svg{width:26px;height:26px}
-.pins{position:absolute;inset:0;pointer-events:none}
-.pin{position:absolute;pointer-events:auto;display:flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;transform:translate(-9px,-9px);opacity:0;animation:aparecer .6s ease forwards}
-.pin-dot{position:relative;width:18px;height:18px;border-radius:50%;background:var(--teal-2);box-shadow:0 0 0 4px rgba(93,203,211,.25);flex:none}
-.pin-dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid var(--teal-2);animation:onda 2.4s ease-out infinite}
-.pin-tag{display:flex;flex-direction:column;align-items:flex-start;background:rgba(8,32,36,.9);border:1px solid var(--line-dark);border-radius:10px;padding:7px 11px;text-align:left;transition:border-color .2s,transform .2s;white-space:nowrap}
-.pin-tag b{font-size:13px;color:#fff;font-weight:700}
-.pin-tag small{font-family:var(--mono);font-size:11px;color:var(--teal-2)}
-.pin:hover .pin-tag{border-color:var(--teal-2);transform:translateX(3px)}
-.pin.izq{flex-direction:row-reverse;transform:translate(calc(-100% + 9px),-9px)}
-@keyframes onda{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.6);opacity:0}}
-@keyframes aparecer{to{opacity:1}}
 @media (max-width:980px){
   .hero-grid{grid-template-columns:1fr;gap:40px;padding-block:48px 80px;min-height:0}
   .lote{justify-self:start;width:min(100%,420px)}
   .lote img{aspect-ratio:4/3}
   .hero::after{background:linear-gradient(180deg,rgba(8,32,36,.9) 0%,rgba(8,32,36,.72) 60%,rgba(8,32,36,.92) 100%)}
-  .pins{display:none}
-  .hud-coord{display:none}
 }
 @media (max-width:640px){
   .hero h1{font-size:30px}
@@ -154,15 +128,6 @@ h2 em,h1 em{font-style:normal;color:var(--teal-deep)}
   .buscador button{grid-column:1/-1;justify-content:center;padding:14px}
   .hero-ctas .btn{flex:1}
 }
-@media (prefers-reduced-motion:reduce){.pin-dot::after{animation:none}.pin{animation:none;opacity:1}}
-
-/* ---------- Franja de comunas ---------- */
-.franja{background:var(--teal-deep);color:#fff;overflow:hidden;border-block:1px solid rgba(255,255,255,.15)}
-.franja-track{display:flex;width:max-content;animation:correr 40s linear infinite}
-.franja-track span{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:14px 22px;display:flex;align-items:center;gap:22px;white-space:nowrap}
-.franja-track span::after{content:"◆";font-size:8px;opacity:.6}
-@keyframes correr{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.franja-track{animation:none}}
 
 /* ---------- Secciones ---------- */
 .section{padding-block:clamp(72px,10vw,120px)}
@@ -361,6 +326,105 @@ h2 em,h1 em{font-style:normal;color:var(--teal-deep)}
 .modal-table td[colspan]{text-align:left}
 .modal-cta{display:grid;gap:10px;margin-top:18px}
 @media (max-width:860px){.modal-overlay{padding:0;align-items:flex-end}.modal-box{border-radius:22px 22px 0 0;max-height:94svh}.modal-content{grid-template-columns:1fr;gap:24px}.modal-gallery{aspect-ratio:4/3}.ficha{position:static}}
+
+/* Renovación visual — catálogo inmobiliario */
+:root{
+  --plan:#102b2a;--ink:#173b36;--ink-2:#244b44;--teal-deep:#23695e;
+  --teal:#358274;--teal-2:#bde3d6;--sand:#d7b77e;
+  --paper:#f7f6f2;--paper-2:#ebe8df;--surface:#fff;
+  --text:#26352f;--muted:#636e67;--line:rgba(23,59,54,.14);
+  --on-dark:#f0f6f3;--on-dark-muted:#b7cbc4;--line-dark:rgba(189,227,214,.22);
+  --serif:"DM Serif Display",Georgia,serif;--sans:"Manrope",system-ui,sans-serif;
+}
+.wrap{max-width:1280px;padding-inline:32px}
+html{scroll-padding-top:84px}
+body{font-size:15px}
+h1,h2{font-weight:400;letter-spacing:-.035em;line-height:1.08}
+h3{font-family:var(--sans);letter-spacing:-.035em}
+h2{font-size:clamp(34px,4vw,51px)}
+.eyebrow{font-family:var(--sans);font-weight:750;letter-spacing:.12em;font-size:11px}
+.eyebrow::before{width:19px;height:2px}
+.nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);color:var(--ink)}
+.nav .wrap{height:78px}
+.brand img{width:45px;height:45px;padding:0;background:transparent;object-fit:contain}
+.nav .brand small{color:var(--teal-deep);letter-spacing:.22em}
+.nav-links{gap:24px}
+.nav-links a{color:var(--muted);font-weight:650}
+.nav-links a:hover{color:var(--teal-deep)}
+.nav-cta{background:var(--ink);color:white;padding:12px 17px;font-size:13px}
+.menu-toggle{border-color:var(--line)}.menu-toggle span{background:var(--ink)}
+.hero{background:var(--paper);color:var(--ink);isolation:isolate}
+.hero::after{display:none}
+.hero-grid{grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:30px 64px;min-height:0;padding-block:58px 38px;align-items:center}
+.hero-copy{padding:8px 0}
+.hero .eyebrow{color:var(--teal-deep)}
+.hero h1{color:var(--ink);font-weight:400;letter-spacing:-.04em;font-size:clamp(46px,5.7vw,79px);line-height:1.02;margin:20px 0 22px;max-width:14ch;text-wrap:initial}
+.hero h1 em{color:var(--teal-deep)}
+.hero-lead{color:var(--muted);font-size:17px;line-height:1.75;max-width:48ch}
+.hero-ctas{margin-top:26px}
+.btn{border-radius:9px;padding:13px 21px}
+.hero .btn-primary{background:var(--ink);color:white}
+.hero .btn-primary:hover{background:var(--teal-deep)}
+.hero .btn-ghost{color:var(--ink);border-color:var(--line);background:transparent}
+.hero .btn-ghost:hover{border-color:var(--teal-deep)}
+.lote{width:100%;max-width:none;justify-self:stretch;padding:0;background:var(--paper-2);border:0;border-radius:22px;overflow:hidden;box-shadow:0 18px 48px -28px rgba(23,59,54,.4)}
+.lote img{aspect-ratio:1.34;object-fit:cover;border-radius:0}
+.lote figcaption{position:absolute;left:16px;right:16px;bottom:16px;padding:14px 17px;background:rgba(255,255,255,.96);border-radius:12px;color:var(--ink);font-family:var(--sans);letter-spacing:0;text-transform:none;box-shadow:0 8px 32px #102b2a22;font-size:13px;flex-wrap:wrap}
+.lote figcaption b{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--teal-deep);font-weight:800}
+.buscador{grid-column:1/-1;max-width:none;margin:0;grid-template-columns:1fr 1fr 1.5fr auto;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 10px 30px -24px #173b3666;overflow:visible}
+.buscador label{padding:13px 20px;border-color:var(--line);justify-content:center}
+.buscador label span{font-family:var(--sans);letter-spacing:.06em;color:var(--muted);font-weight:750;font-size:10px}
+.buscador select,.buscador input{color:var(--ink);font-size:15px;appearance:auto;-webkit-appearance:auto}
+.buscador input::placeholder{color:var(--muted)}
+.buscador button{background:var(--teal-deep);color:#fff;padding:14px 26px;border-radius:10px;justify-content:center}
+.buscador button:hover{background:var(--ink)}
+.stats{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding-inline:0;max-width:1216px;margin:0 auto}
+.stats-wrap{padding:38px 32px 0;background:var(--paper)}
+.stat{padding:24px 26px}.stat-num{font-family:var(--sans);font-size:32px;font-weight:800}
+.stat-label{font-family:var(--sans);font-size:12px;text-transform:none;letter-spacing:0;max-width:none;margin-top:6px}
+.section{padding-block:clamp(58px,7vw,96px)}
+.section-head{margin-bottom:32px;gap:18px}
+.section-head h2{margin-top:8px}
+#propiedades{background:#fff;border:0}
+.filters{gap:8px;margin-bottom:18px}
+.filter-btn{background:white;padding:10px 15px;font-size:13px;border-radius:8px}
+.filter-btn.active{background:var(--ink)}
+.prop-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.prop-card{background:#fff;border-radius:16px;box-shadow:0 5px 20px -15px #173b3644}
+.prop-img{aspect-ratio:16/11}
+.prop-body{padding:19px;gap:7px}
+.prop-price{font-family:var(--sans);font-size:22px;letter-spacing:-.045em}
+.prop-title{font-size:16px;line-height:1.45}
+.chip{font-family:var(--sans);font-size:10px;font-weight:750;letter-spacing:.06em;padding:6px 9px}
+.chip.op{background:var(--ink);color:white}
+.prop-specs span{font-family:var(--sans);background:var(--paper);border:0;font-size:12px;padding:5px 8px}
+.prop-foot{border-top:1px solid var(--line);padding-top:13px;gap:8px;flex-wrap:wrap}
+.prop-more{font-size:13px}
+.prop-arrow:focus-visible{opacity:1}
+.about{gap:70px}
+.retrato{border-radius:20px;aspect-ratio:1.15;background:linear-gradient(145deg,#173b36,#2a584b)}
+.monograma{font-family:var(--serif);font-weight:400}
+.credencial span{font-family:var(--sans);text-transform:none;letter-spacing:0}
+.servicios{border:0;border-radius:0;background:transparent;gap:18px;overflow:visible}
+.serv{border:1px solid var(--line);border-radius:16px;background:white;padding:26px}
+.serv:last-child{border-right:1px solid var(--line)}
+.serv svg{margin:0 0 20px;width:36px;height:36px;color:var(--teal-deep)}
+.serv h3{font-size:20px}
+.testi-section{background:var(--ink)}
+.testi-card{border-radius:15px;padding:25px;background:#ffffff08}
+.testi-meta,.blog-date,.blog-tag,.campo span,.dato span,.ficha-titulo,.modal-desc-label{font-family:var(--sans);letter-spacing:.06em}
+.blog-card{border-radius:16px}.blog-body h3{line-height:1.35}
+.qa-panel,.contact-form{border-radius:18px}
+.modal-box{background:#fff;border-radius:18px}.modal-price{font-family:var(--sans);font-weight:800}
+.ficha{background:var(--paper);border-radius:14px}
+.wsp-float{background:var(--teal-deep);font-size:13px}
+.reveal,.prop-card{opacity:1;transform:none}
+@media(max-width:1100px){.nav-links{gap:15px}.hero-grid{gap:26px 40px}.prop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:920px){.nav-links{background:#fff;border-color:var(--line)}.nav-links a{border-color:var(--line)}.hero-grid{grid-template-columns:1fr 1fr;gap:26px}.hero h1{font-size:clamp(40px,6vw,58px)}.lote img{aspect-ratio:1}.about{gap:36px}}
+@media(max-width:760px){.wrap{padding-inline:20px}.nav .wrap{height:68px}.hero-grid{grid-template-columns:1fr;padding-block:34px 26px;gap:25px}.hero-copy{padding:0}.hero h1{font-size:clamp(43px,10vw,61px);max-width:15ch;margin:16px 0}.hero-lead{font-size:15px}.hero-ctas{margin-top:20px}.hero-ctas .btn{flex:0 1 auto;font-size:13px;padding:12px 14px}.buscador{grid-row:2}.lote{grid-row:3;border-radius:15px}.lote img{aspect-ratio:16/10}.lote figcaption{left:10px;right:10px;bottom:10px;padding:10px 12px;font-size:12px}.buscador{grid-template-columns:1fr 1fr;gap:0}.buscador label{padding:12px 14px}.buscador label:nth-child(2){border-right:0}.buscador label:nth-child(3){grid-column:1/-1;border-top:1px solid var(--line);border-right:0}.buscador button{grid-column:1/-1;margin:6px;padding:12px}.stats-wrap{padding:25px 20px 0}.stat{padding:17px 14px}.stat-num{font-size:27px}.stat-label{font-size:12px}.section-head .lead{font-size:15px}.serv{border:1px solid var(--line)}.prop-grid{gap:14px}.prop-body{padding:16px}.prop-price{font-size:20px}.modal-box{border-radius:18px 18px 0 0}}
+@media(max-width:540px){.prop-grid{grid-template-columns:1fr}.hero-ctas{gap:8px}.brand img{width:38px;height:38px}.brand b{font-size:14px}.brand small{font-size:9px}.dato{flex-wrap:wrap}.dato b,.dato a{text-align:left;overflow-wrap:anywhere}.section{padding-block:53px}.filters{gap:6px}.filter-btn{padding:8px 11px;font-size:12px}.qa-panel{padding:22px}.qa-form input{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
 </style>
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
@@ -389,19 +453,21 @@ h2 em,h1 em{font-style:normal;color:var(--teal-deep)}
 </header>
 
 <main>
-<section class="hero on-dark" id="top">
-  <canvas id="plano" aria-hidden="true"></canvas>
-  <div class="hud hud-coord" aria-hidden="true"><i>33°27′S · 70°40′O</i><br>Región Metropolitana</div>
-  <div class="hud hud-escala" aria-hidden="true"><span></span>0 — 50 m</div>
-  <div class="hud hud-norte" aria-hidden="true">
-    <svg viewBox="0 0 26 26" fill="none" stroke="currentColor"><circle cx="13" cy="13" r="12" stroke-opacity=".5"/><path d="M13 3l4 10h-8z" fill="currentColor" stroke="none"/><path d="M13 23l-4-10h8z" stroke-opacity=".6"/></svg>N
-  </div>
-  <div class="pins" id="pins"></div>
+<section class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <span class="eyebrow">Corredora de propiedades · 15 años de trayectoria</span>
-      <h1>Cada terreno cuenta una <em>historia</em>. Nosotros la escribimos contigo.</h1>
-      <p class="hero-lead">Casas, terrenos y arriendos en las mejores ubicaciones, guiados por quince años de experiencia local y más de trescientas familias acompañadas hasta la firma.</p>
+      <h1>Encuentra tu <em>próximo lugar.</em></h1>
+      <p class="hero-lead">Compra, vende o arrienda con la experiencia y el respaldo de Claudia Betancourt. Asesoría inmobiliaria personalizada en la Región Metropolitana.</p>
+      <div class="hero-ctas">
+        <a href="#propiedades" class="btn btn-primary">Ver propiedades</a>
+        <a href="#contacto" class="btn btn-ghost">Hablar con una asesora</a>
+      </div>
+    </div>
+    <figure class="lote">
+      <img src="images/parcela-con-dos-casas-sector-los-eucalip-2.jpg" alt="Propiedad destacada" id="heroImg" fetchpriority="high">
+      <figcaption><b>Destacada</b><span id="heroCaption">Parcela en venta · Los Eucaliptos, Talagante</span></figcaption>
+    </figure>
       <form class="buscador" id="searchForm" role="search" aria-label="Buscar propiedades">
         <label><span>Operación</span>
           <select id="searchOp">
@@ -425,22 +491,34 @@ h2 em,h1 em{font-style:normal;color:var(--teal-deep)}
         </label>
         <button type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Buscar</button>
       </form>
-      <div class="hero-ctas">
-        <a href="#propiedades" class="btn btn-primary">Ver propiedades</a>
-        <a href="#contacto" class="btn btn-ghost">Hablar con una asesora</a>
-      </div>
-    </div>
-    <figure class="lote">
-      <i class="esquina e1"></i><i class="esquina e2"></i><i class="esquina e3"></i><i class="esquina e4"></i>
-      <img src="images/casa-en-arriendo-calle-seis-oriente-1.jpg" alt="Propiedad destacada" id="heroImg">
-      <figcaption><b>Destacada</b><span id="heroCaption">Casa en arriendo · Seis Oriente</span></figcaption>
-    </figure>
   </div>
 </section>
 
-<div class="franja" aria-hidden="true"><div class="franja-track" id="franja"></div></div>
+<section class="section" id="propiedades">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Portafolio</span>
+        <h2>Propiedades <em>disponibles</em></h2>
+      </div>
+      <p class="lead">Explora el catálogo y revisa las fotografías, características y detalles de cada propiedad.</p>
+    </div>
+    <div class="filters reveal" role="group" aria-label="Filtrar propiedades">
+      <button class="filter-btn active" data-filter="all">Todas <i></i></button>
+      <button class="filter-btn" data-filter="venta">Venta <i></i></button>
+      <button class="filter-btn" data-filter="arriendo">Arriendo <i></i></button>
+      <button class="filter-btn" data-filter="casa">Casas <i></i></button>
+      <button class="filter-btn" data-filter="departamento">Departamentos <i></i></button>
+      <button class="filter-btn" data-filter="terreno">Terrenos <i></i></button>
+      <button class="filter-btn" data-filter="parcela">Parcelas <i></i></button>
+      <button class="filter-btn" data-filter="comercial">Comerciales <i></i></button>
+    </div>
+    <p class="results-note" id="resultsNote" aria-live="polite"></p>
+    <div class="prop-grid" id="propGrid"></div>
+  </div>
+</section>
 
-<section aria-label="Trayectoria">
+<section class="stats-wrap" aria-label="Trayectoria">
   <div class="wrap stats">
     <div class="stat reveal"><div class="stat-num" data-valor="15">15</div><div class="stat-label">años en el mercado inmobiliario</div></div>
     <div class="stat reveal"><div class="stat-num" data-valor="320" data-sufijo="+">320<sup>+</sup></div><div class="stat-label">propiedades vendidas y arrendadas</div></div>
@@ -475,30 +553,6 @@ h2 em,h1 em{font-style:normal;color:var(--teal-deep)}
   </div>
 </section>
 
-<section class="section" id="propiedades">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">Portafolio</span>
-        <h2>Propiedades <em>disponibles</em></h2>
-      </div>
-      <p class="lead">Una selección de casas, terrenos y arriendos, actualizada cada semana. Toca una propiedad para ver su ficha completa.</p>
-    </div>
-    <div class="filters reveal" role="group" aria-label="Filtrar propiedades">
-      <button class="filter-btn active" data-filter="all">Todas <i></i></button>
-      <button class="filter-btn" data-filter="venta">Venta <i></i></button>
-      <button class="filter-btn" data-filter="arriendo">Arriendo <i></i></button>
-      <button class="filter-btn" data-filter="casa">Casas <i></i></button>
-      <button class="filter-btn" data-filter="departamento">Departamentos <i></i></button>
-      <button class="filter-btn" data-filter="terreno">Terrenos <i></i></button>
-      <button class="filter-btn" data-filter="parcela">Parcelas <i></i></button>
-      <button class="filter-btn" data-filter="comercial">Comerciales <i></i></button>
-    </div>
-    <p class="results-note" id="resultsNote" aria-live="polite"></p>
-    <div class="prop-grid" id="propGrid"></div>
-  </div>
-</section>
-
 <section class="section" id="servicios">
   <div class="wrap">
     <div class="section-head reveal">
@@ -510,19 +564,16 @@ h2 em,h1 em{font-style:normal;color:var(--teal-deep)}
     </div>
     <div class="servicios reveal">
       <article class="serv">
-        <span class="serv-num">01 — Servicios</span>
         <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 20 7l15 12"/><path d="M9 16v17h22V16"/><path d="M17 33v-9h6v9"/></svg>
         <h3>Venta, arriendo y tasación</h3>
         <p>Venta de propiedades, arriendos, tasaciones, gestión de subsidios habitacionales y estudios de títulos.</p>
       </article>
       <article class="serv">
-        <span class="serv-num">02 — Asesorías</span>
         <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M11 5h13l6 6v24H11z"/><path d="M24 5v6h6"/><path d="M15 19h11M15 24h11M15 29h7"/></svg>
         <h3>Legal, comercial y financiera</h3>
         <p>Asesoría legal, comercial, financiera y en inversiones inmobiliarias, para decidir con toda la información.</p>
       </article>
       <article class="serv">
-        <span class="serv-num">03 — Forma de trabajo</span>
         <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><circle cx="15" cy="20" r="7"/><path d="M22 20h14M31 20v5M35 20v4"/></svg>
         <h3>Acompañamiento permanente</h3>
         <p>Visitas a las propiedades, estrategias de comercialización, difusión en portales y redes, gestión documental y acompañamiento hasta la venta, compra, arriendo o entrega.</p>
@@ -1187,171 +1238,11 @@ Base operativa lista para rent a car y flotas: una oportunidad única sin incurr
     });
   });
 
-  /* =========================================================================
-     HERO: plano de loteo animado. Los lotes se dibujan desde la propiedad
-     destacada hacia afuera, una línea de escaneo los recorre y las
-     propiedades publicadas aparecen como pines (al tocarlos se abre la ficha).
-     ========================================================================= */
   const reducirMov = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const plano = (() => {
-    const hero = document.getElementById('top');
-    const cv = document.getElementById('plano');
-    const ctx = cv.getContext('2d');
-    let W = 0, H = 0, lotes = [], avenida = null, t0 = performance.now(), visible = true, activo = false;
-
-    function azar(semilla){ return () => (semilla = (semilla * 16807) % 2147483647, (semilla - 1) / 2147483646); }
-    function achicar(poly, k){
-      const cx = poly.reduce((s, p) => s + p.x, 0) / poly.length;
-      const cy = poly.reduce((s, p) => s + p.y, 0) / poly.length;
-      return {poly: poly.map(p => ({x: cx + (p.x - cx) * k, y: cy + (p.y - cy) * k})), cx, cy};
-    }
-    function generar(){
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      W = hero.clientWidth; H = hero.clientHeight;
-      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const r = azar(20260926);
-      const paso = W < 700 ? 74 : 104;
-      const cols = Math.ceil(W / paso) + 2, filas = Math.ceil(H / paso) + 2;
-      const pts = [];
-      for (let i = 0; i < filas; i++) {
-        pts.push([]);
-        for (let j = 0; j < cols; j++) pts[i].push({x: (j - 1) * paso + (r() - .5) * paso * .38, y: (i - 1) * paso + (r() - .5) * paso * .38});
-      }
-      const fx = W * (W < 980 ? .5 : .74), fy = H * .45;
-      lotes = [];
-      for (let i = 0; i < filas - 1; i++) for (let j = 0; j < cols - 1; j++) {
-        const a = pts[i][j], b = pts[i][j + 1], c = pts[i + 1][j + 1], d = pts[i + 1][j];
-        let partes;
-        if (r() < .45) {
-          const m1 = {x: (a.x + b.x) / 2, y: (a.y + b.y) / 2}, m2 = {x: (d.x + c.x) / 2, y: (d.y + c.y) / 2};
-          partes = [[a, m1, m2, d], [m1, b, c, m2]];
-        } else if (r() < .3) {
-          const m1 = {x: (a.x + d.x) / 2, y: (a.y + d.y) / 2}, m2 = {x: (b.x + c.x) / 2, y: (b.y + c.y) / 2};
-          partes = [[a, b, m2, m1], [m1, m2, c, d]];
-        } else partes = [[a, b, c, d]];
-        partes.forEach(poly => {
-          const l = achicar(poly, .86);
-          l.retraso = Math.hypot(l.cx - fx, l.cy - fy) / Math.max(W, H) * 2.2 + r() * .25;
-          l.brillo = 0; l.pin = false;
-          lotes.push(l);
-        });
-      }
-      avenida = {x0: -40, y0: H * .82, cx: W * .45, cy: H * .52, x1: W + 40, y1: H * .18};
-      t0 = performance.now() - (activo ? 3000 : 0);
-      activo = true;
-    }
-    function trazar(poly){
-      ctx.beginPath();
-      poly.forEach((p, k) => k ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y));
-      ctx.closePath();
-    }
-    function dibujar(ahora){
-      const t = reducirMov ? 99 : (ahora - t0) / 1000;
-      ctx.clearRect(0, 0, W, H);
-      const ciclo = 9, sx = ((t % ciclo) / ciclo) * (W + 400) - 200;
-      // avenida principal
-      ctx.save();
-      ctx.lineCap = 'round';
-      ctx.strokeStyle = 'rgba(93,203,211,.07)'; ctx.lineWidth = 26;
-      ctx.beginPath(); ctx.moveTo(avenida.x0, avenida.y0); ctx.quadraticCurveTo(avenida.cx, avenida.cy, avenida.x1, avenida.y1); ctx.stroke();
-      ctx.setLineDash([10, 12]); ctx.strokeStyle = 'rgba(93,203,211,.22)'; ctx.lineWidth = 1;
-      ctx.stroke();
-      ctx.restore();
-      for (const l of lotes) {
-        const a = Math.min(1, Math.max(0, (t - l.retraso) / .7));
-        if (a <= 0) continue;
-        const cerca = reducirMov ? 0 : Math.max(0, 1 - Math.abs(l.cx - sx) / 150);
-        trazar(l.poly);
-        if (l.pin) {
-          ctx.fillStyle = `rgba(93,203,211,${(.14 + .06 * Math.sin(t * 2.4)) * a})`;
-          ctx.fill();
-          ctx.strokeStyle = `rgba(93,203,211,${.9 * a})`; ctx.lineWidth = 1.4;
-        } else {
-          if (cerca > 0) { ctx.fillStyle = `rgba(93,203,211,${.06 * cerca * a})`; ctx.fill(); }
-          ctx.strokeStyle = `rgba(93,203,211,${(.14 + .4 * cerca) * a})`; ctx.lineWidth = 1;
-        }
-        ctx.stroke();
-      }
-      if (!reducirMov) {
-        const g = ctx.createLinearGradient(sx - 120, 0, sx, 0);
-        g.addColorStop(0, 'rgba(93,203,211,0)'); g.addColorStop(1, 'rgba(93,203,211,.10)');
-        ctx.fillStyle = g; ctx.fillRect(sx - 120, 0, 120, H);
-        ctx.fillStyle = 'rgba(93,203,211,.45)'; ctx.fillRect(sx, 0, 1, H);
-      }
-      if (!reducirMov && visible) requestAnimationFrame(dibujar);
-    }
-    new IntersectionObserver(e => {
-      const antes = visible; visible = e[0].isIntersecting;
-      if (visible && !antes && !reducirMov) requestAnimationFrame(dibujar);
-    }).observe(hero);
-    let espera;
-    window.addEventListener('resize', () => { clearTimeout(espera); espera = setTimeout(() => { generar(); ubicarPins(); if (reducirMov) dibujar(0); }, 200); });
-    generar();
-    requestAnimationFrame(dibujar);
-    return { lotes: () => lotes, redibujar: () => { if (reducirMov) dibujar(0); }, ancho: () => W, alto: () => H };
-  })();
-
-  // Pines de las propiedades sobre el plano (solo en pantallas anchas, donde hay espacio libre).
-  function ubicarPins(){
-    const cont = document.getElementById('pins');
-    cont.innerHTML = '';
-    plano.lotes().forEach(l => l.pin = false);
-    if (window.innerWidth < 980 || !properties.length) { plano.redibujar(); return; }
-    const hero = document.getElementById('top').getBoundingClientRect();
-    const evitar = [document.querySelector('.hero-copy'), document.querySelector('.lote'), document.querySelector('.hud-coord')].map(el => {
-      const r = el.getBoundingClientRect();
-      return {x0: r.left - hero.left - 14, y0: r.top - hero.top - 26, x1: r.right - hero.left + 14, y1: r.bottom - hero.top + 26};
-    });
-    const W = plano.ancho(), H = plano.alto();
-    const libres = plano.lotes().filter(l => l.cx > 60 && l.cx < W - 60 && l.cy > 70 && l.cy < H - 60 &&
-      !evitar.some(z => l.cx > z.x0 - 160 && l.cx < z.x1 + 160 && l.cy > z.y0 && l.cy < z.y1));  // la etiqueta puede ir a cualquier lado del pin
-    libres.sort((a, b) => (a.cx * 7.1 + a.cy * 3.3) % 11 - (b.cx * 7.1 + b.cy * 3.3) % 11);
-    // Se prueba cada lote libre: se pone el pin, se mide la etiqueta real y,
-    // si choca con el texto, la foto u otro pin, se voltea o se descarta.
-    const cruza = (a, b) => !(a.x1 < b.x0 || a.x0 > b.x1 || a.y1 < b.y0 || a.y0 > b.y1);
-    const ocupados = [...evitar];
-    let k = 0;
-    for (const l of libres) {
-      if (k >= Math.min(3, properties.length)) break;
-      const p = properties[k];
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.style.left = l.cx + 'px'; b.style.top = l.cy + 'px';
-      b.style.animationDelay = (1.2 + k * .35) + 's';
-      const precio = String(p.price || '').split('(')[0].trim();
-      b.innerHTML = `<span class="pin-dot"></span><span class="pin-tag"><b>${esc(comunaDe(p) || p.title)}</b><small>${esc(precio.length > 26 ? precio.slice(0, 25) + '…' : precio)}</small></span>`;
-      b.setAttribute('aria-label', 'Ver ' + (p.title || 'propiedad'));
-      cont.appendChild(b);
-      let caja = null;
-      for (const izq of (l.cx > W / 2 ? [true, false] : [false, true])) {
-        b.className = 'pin' + (izq ? ' izq' : '');
-        const r = b.getBoundingClientRect();
-        const c = {x0: r.left - hero.left - 12, y0: r.top - hero.top - 12, x1: r.right - hero.left + 12, y1: r.bottom - hero.top + 12};
-        if (c.x0 >= 0 && c.x1 <= W && !ocupados.some(z => cruza(c, z))) { caja = c; break; }
-      }
-      if (!caja) { b.remove(); continue; }
-      ocupados.push(caja);
-      l.pin = true;
-      b.addEventListener('click', () => openPropertyModal(p));
-      k++;
-    }
-    plano.redibujar();
-  }
-
-  // Franja con las comunas donde hay propiedades publicadas.
-  function actualizarFranja(){
-    const comunas = [...new Set(properties.map(comunaDe).filter(Boolean))];
-    const items = [...comunas, 'Venta', 'Arriendo', 'Tasaciones', 'Asesoría legal', 'Estudio de títulos', 'Subsidios habitacionales'];
-    const html = items.map(t => `<span>${esc(t)}</span>`).join('');
-    document.getElementById('franja').innerHTML = html + html;
-  }
 
   // Todo lo que depende de la lista de propiedades.
   function actualizarTodo(){
     renderProps();
-    ubicarPins();
-    actualizarFranja();
   }
   actualizarTodo();
 
