@@ -1,752 +1,487 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CL">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>BETANCOURT Propiedades — Corredora de Propiedades</title>
-<meta name="description" content="Claudia Betancourt, corredora de propiedades con 15 años de experiencia: venta, arriendo, tasación y asesoría inmobiliaria en la Región Metropolitana.">
+<title>Betancourt Propiedades | Corredora de propiedades en Santiago</title>
+<meta name="description" content="Claudia Betancourt, corredora de propiedades con más de 15 años de experiencia. Venta, arriendo y tasación de casas, parcelas, terrenos y locales en la Región Metropolitana.">
+<link rel="canonical" href="https://betancourt-propiedades.web.app/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="BETANCOURT Propiedades — Corredora de Propiedades">
-<meta property="og:description" content="Casas, parcelas, terrenos y arriendos en la Región Metropolitana, con asesoría personalizada de principio a fin.">
-<meta name="theme-color" content="#f7f6f2">
-<link rel="icon" type="image/png" href="images/favicon.png">
-<link rel="apple-touch-icon" href="images/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta property="og:locale" content="es_CL">
+<meta property="og:url" content="https://betancourt-propiedades.web.app/">
+<meta property="og:site_name" content="Betancourt Propiedades">
+<meta property="og:title" content="Betancourt Propiedades | Corredora de propiedades">
+<meta property="og:description" content="Casas, parcelas, terrenos y locales en venta y arriendo, con la asesoría directa de Claudia Betancourt.">
+<meta property="og:image" content="https://betancourt-propiedades.web.app/images/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/logo.png">
+<link rel="preload" href="/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Betancourt Propiedades","url":"https://betancourt-propiedades.web.app/","image":"https://betancourt-propiedades.web.app/images/compartir.jpg","logo":"https://betancourt-propiedades.web.app/images/logo_2.png","telephone":"+56920277931","email":"betanclaudia@gmail.com","areaServed":"Región Metropolitana, Chile","openingHours":"Mo-Su 09:00-19:00","employee":{"@type":"Person","name":"Claudia Betancourt","jobTitle":"Asesora inmobiliaria"}}
+</script>
 <style>
+@font-face{font-family:"Bodoni Moda";src:url(/fonts/bodoni-moda.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(/fonts/hanken-grotesk.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+/* Colores tomados del logo (turquesa #119FAE). El amarillo se usa solo para "Arriendo". */
 :root{
-  --plan:#082024;
-  --ink:#0B2A2E;
-  --ink-2:#123B40;
-  --teal:#0F9EAC;
-  --teal-2:#5DCBD3;
-  --teal-deep:#0A7580;
-  --sand:#C9A46A;
-  --paper:#F4F2EC;
-  --paper-2:#EAE6DC;
-  --surface:#FFFFFF;
-  --text:#18252A;
-  --muted:#5A676B;
-  --line:rgba(11,42,46,.13);
-  --on-dark:#E6F0EF;
-  --on-dark-muted:#93AFB1;
-  --line-dark:rgba(93,203,211,.2);
-  --serif:"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --sans:"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
-  --r:16px;
+  --marca:#119fae;--hondo:#0b5a66;--tinta:#0c2b31;--texto:#2b444a;--suave:#567076;
+  --palido:#ecf5f6;--linea:#cfe0e3;--blanco:#fff;--sol:#f4cc63;
+  --titulo:"Bodoni Moda",Didot,Georgia,serif;
+  --cuerpo:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{background:var(--paper);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{background:var(--blanco);color:var(--texto);font:400 17px/1.6 var(--cuerpo);-webkit-font-smoothing:antialiased}
+body.fijo{overflow:hidden}
 img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
+a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--teal-2);outline-offset:3px;border-radius:6px}
-::selection{background:var(--teal-2);color:var(--ink)}
-.wrap{max-width:1200px;margin:0 auto;padding-inline:24px}
-h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.025em;line-height:1.12;text-wrap:balance}
-h2{font-size:clamp(28px,3.4vw,44px);color:var(--ink)}
-h2 em,h1 em{font-style:normal;color:var(--teal-deep)}
-.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-deep);display:inline-flex;align-items:center;gap:10px}
-.eyebrow::before{content:"";width:24px;height:1px;background:currentColor}
-.lead{color:var(--muted);font-size:17px;max-width:56ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:15px;border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,border-color .2s,color .2s;white-space:nowrap}
-.btn:hover{transform:translateY(-2px)}
-.btn-primary{background:var(--teal-deep);color:#fff}
-.btn-primary:hover{background:var(--ink)}
-.btn-ghost{border-color:var(--line);color:var(--ink);background:transparent}
-.btn-ghost:hover{border-color:var(--ink)}
-.on-dark .btn-primary{background:var(--teal-2);color:var(--plan)}
-.on-dark .btn-primary:hover{background:#fff}
-.on-dark .btn-ghost{border-color:var(--line-dark);color:var(--on-dark)}
-.on-dark .btn-ghost:hover{border-color:var(--teal-2)}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
-.reveal.visible{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn:hover{transform:none}}
+button{cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--marca);outline-offset:3px}
+h1,h2{font-family:var(--titulo);font-weight:500;color:var(--tinta);line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(33px,4vw,50px)}
+h3{font-size:20px;font-weight:650;line-height:1.3;color:var(--tinta)}
+.ancho{width:min(1240px,100%);margin-inline:auto;padding-inline:32px}
+.seccion{padding-block:clamp(64px,8vw,112px)}
+.intro{max-width:56ch;margin-top:16px}
+.saltar{position:absolute;left:-999px}
+.saltar:focus{left:16px;top:16px;z-index:99;background:#fff;padding:10px 16px}
+.solo-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:12px 24px;border:1.5px solid var(--hondo);border-radius:6px;background:var(--hondo);color:#fff;font-weight:650;text-decoration:none;transition:background .15s,color .15s}
+.boton:hover{background:var(--tinta);border-color:var(--tinta)}
+.boton.claro{background:transparent;color:var(--hondo)}
+.boton.claro:hover{background:var(--palido);border-color:var(--hondo)}
+.boton:disabled{opacity:.6;cursor:wait}
+.boton svg{width:20px;height:20px;flex:none}
 
-/* ---------- NAV ---------- */
-.nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--plan) 86%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-dark);color:var(--on-dark)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:68px}
-.brand{display:flex;align-items:center;gap:12px}
-.brand img{width:38px;height:38px;object-fit:contain;border-radius:8px;background:#fff;padding:3px}
-.brand b{display:block;font-family:var(--sans);font-weight:800;letter-spacing:.14em;font-size:15px;line-height:1.1}
-.brand small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.24em;color:var(--teal-2)}
-.nav-links{display:flex;gap:26px;font-size:14px;font-weight:600}
-.nav-links a{color:var(--on-dark-muted);transition:color .2s}
-.nav-links a:hover{color:#fff}
-.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--teal-2);color:var(--plan);font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px}
-.nav-cta svg{width:16px;height:16px}
-.menu-toggle{display:none;width:42px;height:42px;border:1px solid var(--line-dark);border-radius:10px;background:transparent;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
-.menu-toggle span{width:18px;height:2px;background:var(--on-dark);border-radius:2px;transition:transform .25s,opacity .25s}
-.nav.open .menu-toggle span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.nav.open .menu-toggle span:nth-child(2){opacity:0}
-.nav.open .menu-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-@media (max-width:920px){
-  .menu-toggle{display:flex}
-  .nav-cta{display:none}
-  .nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--plan);border-bottom:1px solid var(--line-dark);padding:8px 24px 18px;display:none}
-  .nav-links a{padding:13px 0;border-bottom:1px solid var(--line-dark);font-size:16px}
-  .nav.open .nav-links{display:flex}
-}
+/* Tamaño óptico fijo: engrosa los trazos finos de la Bodoni para que se lea bien en pantalla */
+h1,h2,.marca b,.cifras dd,.duenos h3,.preguntas h3{font-optical-sizing:none;font-variation-settings:"opsz" 16}
+h1{font-variation-settings:"opsz" 26}
 
-/* ---------- HERO: plano de loteo en vivo ---------- */
-.hero{position:relative;background:var(--plan);color:var(--on-dark);overflow:hidden;isolation:isolate}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,32,36,.94) 0%,rgba(8,32,36,.78) 38%,rgba(8,32,36,.15) 70%,rgba(8,32,36,.35) 100%),linear-gradient(0deg,rgba(8,32,36,.9) 0%,transparent 30%)}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;min-height:min(calc(100svh - 68px),860px);padding-block:56px 88px}
-.hero .eyebrow{color:var(--teal-2)}
-.hero h1{font-size:clamp(32px,4.2vw,56px);font-weight:700;letter-spacing:-.03em;line-height:1.1;color:#fff;margin:20px 0 18px;max-width:18ch}
-.hero h1 em{color:var(--teal-2)}
-.hero-lead{color:var(--on-dark-muted);font-size:18px;max-width:50ch}
-.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.buscador{margin-top:34px;display:grid;grid-template-columns:1fr 1fr 1.3fr auto;background:rgba(255,255,255,.06);border:1px solid var(--line-dark);border-radius:18px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);max-width:680px;overflow:hidden}
-.buscador label{display:flex;flex-direction:column;gap:2px;padding:12px 16px;border-right:1px solid var(--line-dark);min-width:0}
-.buscador label span{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-2)}
-.buscador select,.buscador input{background:transparent;border:0;outline:0;color:#fff;font-weight:600;font-size:15px;width:100%;padding:2px 0;-webkit-appearance:none;appearance:none}
-.buscador select option{color:var(--ink)}
-.buscador input::placeholder{color:var(--on-dark-muted);font-weight:500}
-.buscador button{margin:8px;border:0;border-radius:12px;background:var(--teal-2);color:var(--plan);font-weight:800;padding:0 22px;cursor:pointer;display:flex;align-items:center;gap:8px;transition:background .2s}
-.buscador button:hover{background:#fff}
-.buscador button svg{width:18px;height:18px}
-.lote{position:relative;justify-self:end;width:min(100%,360px);padding:10px;background:rgba(8,32,36,.72);border:1px solid var(--line-dark);border-radius:20px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
-.lote img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px}
-.lote figcaption{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 6px 4px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--on-dark-muted)}
-.lote figcaption b{color:var(--teal-2);font-weight:500}
-@media (max-width:980px){
-  .hero-grid{grid-template-columns:1fr;gap:40px;padding-block:48px 80px;min-height:0}
-  .lote{justify-self:start;width:min(100%,420px)}
-  .lote img{aspect-ratio:4/3}
-  .hero::after{background:linear-gradient(180deg,rgba(8,32,36,.9) 0%,rgba(8,32,36,.72) 60%,rgba(8,32,36,.92) 100%)}
-}
-@media (max-width:640px){
-  .hero h1{font-size:30px}
-  .hero-lead{font-size:16px}
-  .buscador{grid-template-columns:1fr 1fr}
-  .buscador label:nth-child(2){border-right:0}
-  .buscador label:nth-child(3){grid-column:1/-1;border-right:0;border-top:1px solid var(--line-dark)}
-  .buscador button{grid-column:1/-1;justify-content:center;padding:14px}
-  .hero-ctas .btn{flex:1}
-}
+/* Encabezado */
+.barra{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--linea)}
+.barra .ancho{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--tinta)}
+.marca svg{width:50px;height:32px;color:var(--marca);flex:none}
+.marca b{display:block;font:600 21px/1 var(--titulo);letter-spacing:.03em}
+.marca small{display:block;font-size:13px;line-height:1.2;margin-top:3px;color:var(--suave)}
+.menu{display:flex;align-items:center;gap:28px;font-size:16px;font-weight:550}
+.menu a:not(.boton){text-decoration:none;color:var(--texto);padding-block:8px}
+.menu a:not(.boton):hover{color:var(--hondo);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.menu .boton{min-height:44px;padding:8px 18px}
+.abrir-menu{display:none;min-height:44px;padding:8px 16px;background:#fff;border:1.5px solid var(--linea);border-radius:6px;font-weight:600}
 
-/* ---------- Secciones ---------- */
-.section{padding-block:clamp(72px,10vw,120px)}
-.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:44px;flex-wrap:wrap}
-.section-head h2{margin-top:14px}
-.section-head .lead{max-width:44ch}
+/* Portada: la foto va recortada con el techo del logo */
+.portada{background:var(--palido)}
+.portada .ancho{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:32px 72px;align-items:center;padding-block:52px 64px}
+.portada h1{font-size:clamp(44px,5.4vw,76px);max-width:11ch}
+.portada .intro{font-size:19px;max-width:44ch;margin-top:22px}
+.casa{position:relative;padding-top:4%}
+.casa-foto{clip-path:polygon(0 23%,50% 0,72% 10.1%,72% 2%,80% 2%,80% 13.8%,100% 23%,100% 100%,0 100%);aspect-ratio:1/.96;background:var(--linea)}
+.casa-foto img{width:100%;height:100%;object-fit:cover}
+.casa>svg{position:absolute;left:-3%;top:0;width:106%;height:auto;color:var(--marca);pointer-events:none}
+.casa figcaption{margin-top:14px;font-size:16px;color:var(--suave)}
+.buscador{margin-top:32px;background:#fff;border:1px solid var(--linea);border-radius:8px;padding:20px;max-width:560px}
+.opciones{display:flex;border:1.5px solid var(--linea);border-radius:6px;overflow:hidden}
+.opciones label{flex:1;position:relative;cursor:pointer}
+.opciones input{position:absolute;opacity:0;inset:0}
+.opciones span{display:flex;align-items:center;justify-content:center;min-height:46px;padding:8px 14px;font-weight:600;font-size:16px;white-space:nowrap}
+.opciones label+label{border-left:1.5px solid var(--linea)}
+.opciones input:checked+span{background:var(--hondo);color:#fff}
+.opciones input:focus-visible+span{outline:3px solid var(--marca);outline-offset:-3px}
+.pareja{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-block:14px}
+.campo{display:block}
+.campo>span{display:block;font-size:15px;font-weight:600;color:var(--tinta);margin-bottom:5px}
+.campo input,.campo textarea,.campo select{width:100%;min-height:48px;padding:10px 13px;border:1.5px solid #a9c3c8;border-radius:6px;background:#fff;color:var(--tinta);font-size:17px}
+.campo select{-webkit-appearance:none;appearance:none;padding-right:38px;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%230b5a66' stroke-width='2'%3E%3Cpath d='m1 1.5 5 5 5-5'/%3E%3C/svg%3E") right 14px center/12px no-repeat}
+.campo textarea{min-height:130px;resize:vertical;display:block}
+.buscador .boton{width:100%}
 
-/* Stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
-.stat{padding:40px 24px;border-right:1px solid var(--line)}
-.stat:last-child{border-right:0}
-.stat-num{font-family:var(--serif);font-weight:800;letter-spacing:-.03em;font-size:clamp(38px,4.6vw,56px);line-height:1;color:var(--ink)}
-.stat-num sup{font-size:.45em;color:var(--teal-deep);vertical-align:top;margin-left:2px}
-.stat-label{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:10px;max-width:22ch}
-@media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.stat{padding:28px 16px}}
+/* Catálogo */
+.herramientas{display:grid;grid-template-columns:minmax(280px,1.5fr) repeat(3,minmax(0,1fr));gap:16px;align-items:end;margin-top:36px}
+.resumen{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0 26px;color:var(--suave)}
+.enlace{background:none;border:0;color:var(--hondo);font-weight:650;text-decoration:underline;text-underline-offset:4px;padding:0}
+.enlace:hover{color:var(--tinta)}
+.grilla{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 28px}
+.aviso{display:flex;flex-direction:column}
+.aviso-foto{position:relative;aspect-ratio:4/3;background:var(--palido);overflow:hidden;border-radius:4px;touch-action:pan-y}
+.aviso-foto>img{width:100%;height:100%;object-fit:cover}
+.abrir{position:absolute;inset:0;width:100%;background:none;border:0;z-index:1}
+.abrir:focus-visible{outline-offset:-4px}
+.operacion{position:absolute;left:0;bottom:0;z-index:2;background:var(--hondo);color:#fff;font-weight:650;font-size:15px;line-height:1;padding:9px 14px;border-radius:0 4px 0 0;pointer-events:none}
+.operacion.arriendo{background:var(--sol);color:var(--tinta)}
+.conteo{position:absolute;right:10px;bottom:10px;z-index:2;background:rgba(12,43,49,.78);color:#fff;font-size:14px;line-height:1;padding:7px 10px;border-radius:4px;pointer-events:none;font-variant-numeric:tabular-nums}
+.flecha{position:absolute;top:50%;z-index:3;width:44px;height:44px;margin-top:-22px;display:grid;place-items:center;border:0;border-radius:50%;background:rgba(255,255,255,.94);color:var(--tinta)}
+.flecha:hover{background:var(--tinta);color:#fff}
+.flecha svg{width:20px;height:20px}
+.flecha.atras{left:10px}.flecha.sig{right:10px}
+@media(hover:hover){.aviso .flecha{opacity:0;transition:opacity .15s}.aviso:hover .flecha,.aviso .flecha:focus-visible{opacity:1}}
+.precio{margin-top:16px;font-size:25px;font-weight:700;line-height:1.2;color:var(--tinta);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.precio small{font-size:16px;font-weight:500;letter-spacing:0;color:var(--suave)}
+.precio-ref{color:var(--suave);font-size:16px;font-variant-numeric:tabular-nums}
+.aviso h3{margin-top:8px;font-size:18px}
+.lugar{font-size:16px;color:var(--suave);margin-top:2px}
+.datos-cortos{list-style:none;display:flex;flex-wrap:wrap;gap:2px 0;margin-top:10px;font-size:16px}
+.datos-cortos li+li::before{content:"";display:inline-block;width:1px;height:.85em;background:#a9c3c8;margin:0 10px;vertical-align:-1px}
+.aviso-pie{margin-top:auto;padding-top:14px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px}
+.aviso-pie .enlace{padding-block:5px;font-size:16px;line-height:1.4}
+.fantasma{background:var(--palido);border-radius:4px}
+.fantasma.f{aspect-ratio:4/3}.fantasma.a{height:26px;width:55%;margin-top:18px}.fantasma.b{height:18px;width:80%;margin-top:12px}
+.vacio{grid-column:1/-1;background:var(--palido);padding:40px 28px;border-radius:4px}
+.vacio p{margin:6px 0 18px}
+.mas{display:flex;justify-content:center;margin-top:48px}
 
-/* Nosotros */
-.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
-.retrato{position:relative;aspect-ratio:1;border-radius:28px;background:var(--ink);overflow:hidden;display:grid;place-items:center;color:var(--teal-2)}
-.retrato svg.curvas{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
-.monograma{position:relative;font-family:var(--serif);font-weight:800;letter-spacing:-.04em;font-size:clamp(96px,13vw,160px);line-height:1;color:#fff}
-.monograma em{color:var(--teal-2)}
-.credencial{position:absolute;left:20px;right:20px;bottom:20px;display:flex;flex-wrap:wrap;gap:8px}
-.credencial span{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line-dark);background:rgba(8,32,36,.6);color:var(--on-dark);padding:6px 10px;border-radius:999px}
-.about h2{margin:14px 0 20px}
-.about-lead{font-size:20px;color:var(--ink);font-weight:600;margin-bottom:16px}
-.about p+p{margin-top:14px}
-.about p{color:var(--muted)}
-.firma{margin-top:24px;font-weight:700;font-size:16px;color:var(--teal-deep)}.firma::before{content:"— "}
-@media (max-width:860px){.about{grid-template-columns:1fr;gap:36px}.retrato{max-width:420px}}
-
-/* Propiedades */
-#propiedades{background:var(--surface);border-block:1px solid var(--line)}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
-.filter-btn{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:all .2s}
-.filter-btn i{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--muted)}
-.filter-btn:hover{border-color:var(--ink)}
-.filter-btn.active{background:var(--ink);border-color:var(--ink);color:#fff}
-.filter-btn.active i{color:var(--teal-2)}
-.results-note{font-size:14px;color:var(--muted);min-height:22px;margin-bottom:14px}
-.results-note a{color:var(--teal-deep);font-weight:700;text-decoration:underline}
-.prop-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:26px}
-@media (max-width:420px){.prop-grid{grid-template-columns:1fr}}
-.prop-card{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease,box-shadow .3s,border-color .3s}
-.prop-card.visible{opacity:1;transform:none}
-.prop-card:hover{box-shadow:0 30px 60px -30px rgba(11,42,46,.35);border-color:rgba(11,42,46,.25)}
-.prop-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper-2);cursor:pointer;touch-action:pan-y}
-.prop-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s ease,transform 1.2s ease}
-.prop-slide.active{opacity:1}
-.prop-card:hover .prop-slide.active{transform:scale(1.04)}
-.chips{position:absolute;top:14px;left:14px;display:flex;gap:6px;z-index:2}
-.chip{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--ink);font-weight:500}
-.chip.op{background:var(--ink);color:var(--teal-2)}
-.fotos{position:absolute;right:14px;top:14px;z-index:2;font-family:var(--mono);font-size:11px;color:#fff;background:rgba(8,32,36,.6);padding:5px 9px;border-radius:999px;display:flex;align-items:center;gap:5px}
-.fotos svg{width:13px;height:13px}
-.prop-arrow{position:absolute;top:50%;z-index:3;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;opacity:0;transition:opacity .25s;display:grid;place-items:center}
-.prop-prev{left:12px}.prop-next{right:12px}
-.prop-card:hover .prop-arrow{opacity:1}
-@media (hover:none){.prop-arrow{opacity:1;width:34px;height:34px;background:rgba(255,255,255,.8)}}
-.prop-dots{position:absolute;bottom:12px;left:0;right:0;z-index:2;display:flex;justify-content:center;gap:5px}
-.prop-dot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55);transition:all .25s}
-.prop-dot.active{background:#fff;width:18px;border-radius:4px}
-.prop-body{padding:22px 22px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
-.prop-price{font-family:var(--serif);font-weight:800;letter-spacing:-.02em;font-size:23px;line-height:1.2;color:var(--ink)}
-.prop-title{font-weight:700;font-size:17px;line-height:1.35;color:var(--text)}
-.prop-loc{display:flex;gap:6px;align-items:flex-start;color:var(--muted);font-size:14px}
-.prop-loc svg{width:15px;height:15px;flex:none;margin-top:3px;color:var(--teal-deep)}
-.prop-specs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.prop-specs span{font-family:var(--mono);font-size:11.5px;color:var(--ink);background:var(--surface);border:1px solid var(--line);padding:4px 9px;border-radius:8px}
-.prop-foot{margin-top:auto;padding-top:16px;display:flex;justify-content:space-between;align-items:center;border-top:1px dashed var(--line);margin-top:18px}
-.prop-more{font-weight:700;font-size:14px;color:var(--teal-deep);background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0}
-.prop-more svg{width:16px;height:16px;transition:transform .2s}
-.prop-card:hover .prop-more svg{transform:translateX(4px)}
-.prop-wsp{font-size:13px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
-.prop-wsp:hover{color:var(--teal-deep)}
-.prop-wsp svg{width:16px;height:16px}
-.empty-grid{grid-column:1/-1;text-align:center;padding:56px 20px;border:1px dashed var(--line);border-radius:22px;color:var(--muted)}
-.empty-grid a{color:var(--teal-deep);font-weight:700}
+/* Claudia */
+.claudia{background:var(--hondo);color:#e2f1f3}
+.claudia .ancho{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1fr);gap:72px;align-items:end}
+.claudia-foto{padding-top:56px;align-self:end}
+.claudia-foto img{width:100%;max-width:540px;height:auto;margin-inline:auto}
+.claudia-texto{padding-block:72px;align-self:center}
+.claudia h2{color:#fff}
+.claudia p{margin-top:16px;max-width:58ch}
+.claudia .cargo{font-size:21px;line-height:1.45;color:#fff}
+.cifras{display:grid;grid-template-columns:repeat(4,auto);gap:20px 28px;justify-content:space-between;margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.28)}
+.cifras dt{font-size:15px;line-height:1.35;max-width:15ch}
+.cifras dd{font:500 38px/1 var(--titulo);font-variant-numeric:lining-nums;color:#fff;margin-bottom:8px}
+.cifras div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
 
 /* Servicios */
-.servicios{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--surface)}
-.serv{padding:36px 30px 34px;border-right:1px solid var(--line);position:relative;transition:background .3s}
-.serv:last-child{border-right:0}
-.serv:hover{background:var(--paper)}
-.serv-num{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--teal-deep)}
-.serv svg{width:40px;height:40px;color:var(--ink);margin:26px 0 20px}
-.serv h3{font-size:22px;color:var(--ink);margin-bottom:10px}
-.serv p{color:var(--muted);font-size:15px}
-@media (max-width:860px){.servicios{grid-template-columns:1fr}.serv{border-right:0;border-bottom:1px solid var(--line)}.serv:last-child{border-bottom:0}}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:44px}
+.tres>*{border-top:2px solid var(--marca);padding-top:20px}
+.tres p{margin-top:8px}
+.duenos{margin-top:64px;background:var(--palido);border-radius:8px;padding:40px 44px;display:flex;align-items:center;justify-content:space-between;gap:28px 48px;flex-wrap:wrap}
+.duenos h3{font:500 clamp(26px,2.6vw,34px)/1.15 var(--titulo)}
+.duenos p{margin-top:8px;max-width:54ch}
+.testimonios{border-top:1px solid var(--linea)}
+.testimonios .tres>*{border:0;padding:0;display:flex;flex-direction:column}
+.testimonios blockquote{font-size:19px;line-height:1.55;color:var(--tinta)}
+.testimonios figcaption{margin-top:18px;font-size:16px;color:var(--suave)}
+.testimonios figcaption b{display:block;color:var(--tinta);font-weight:650}
 
-/* Testimonios */
-.testi-section{background:var(--ink);color:var(--on-dark);position:relative;overflow:hidden}
-.testi-section h2{color:#fff}
-.testi-section h2 em{color:var(--teal-2)}
-.testi-section .eyebrow{color:var(--teal-2)}
-.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.testi-card{border:1px solid var(--line-dark);border-radius:22px;padding:30px;background:rgba(255,255,255,.03);display:flex;flex-direction:column;gap:22px}
-.testi-card blockquote{font-size:17px;line-height:1.6;color:#fff;font-weight:500}
-.stars{color:var(--sand);letter-spacing:4px;font-size:14px}
-.testi-who{display:flex;align-items:center;gap:12px;margin-top:auto}
-.avatar{width:42px;height:42px;border-radius:50%;background:var(--teal-2);color:var(--plan);display:grid;place-items:center;font-weight:800;font-size:14px}
-.testi-name{font-weight:700;color:#fff}
-.testi-meta{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--on-dark-muted);text-transform:uppercase}
-@media (max-width:900px){.testi-grid{grid-template-columns:1fr}}
-
-/* Blog */
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.blog-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
-.blog-card.is-link{cursor:pointer}
-.blog-card:hover{transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(11,42,46,.35)}
-.blog-img{aspect-ratio:16/10;overflow:hidden;background:var(--paper-2)}
-.blog-img img{width:100%;height:100%;object-fit:cover}
-.blog-body{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
-.blog-tag{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-deep)}
-.blog-body h3{font-size:20px;color:var(--ink)}
-.blog-body p{color:var(--muted);font-size:15px}
-.blog-date{margin-top:auto;padding-top:10px;font-family:var(--mono);font-size:11px;color:var(--muted)}
-@media (max-width:900px){.blog-grid{grid-template-columns:1fr}}
-
-/* Preguntas */
-.qa-panel{margin-top:56px;background:var(--ink);color:var(--on-dark);border-radius:28px;padding:clamp(28px,5vw,52px);display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;position:relative;overflow:hidden}
-.qa-head h3{font-size:clamp(26px,3vw,34px);color:#fff;margin:12px 0 12px}
-.qa-head p{color:var(--on-dark-muted)}
-.qa-head .eyebrow{color:var(--teal-2)}
-.qa-form{display:flex;gap:8px;background:rgba(255,255,255,.06);border:1px solid var(--line-dark);border-radius:16px;padding:6px}
-.qa-form input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:#fff;padding:10px 12px}
-.qa-form input::placeholder{color:var(--on-dark-muted)}
-.qa-form button{border:0;border-radius:11px;background:var(--teal-2);color:var(--plan);font-weight:800;padding:10px 18px;cursor:pointer}
-.qa-note{color:var(--teal-2);font-size:14px;margin-top:10px}
-.qa-list{margin-top:18px;display:flex;flex-direction:column;gap:10px;max-height:420px;overflow:auto;padding-right:4px}
-.qa-item{border:1px solid var(--line-dark);border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.03)}
-.qa-q{font-weight:700;color:#fff}
-.qa-a{color:var(--on-dark-muted);margin-top:8px;padding-left:14px;border-left:2px solid var(--teal-2)}
-.qa-status{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-2)}
-.qa-empty{color:var(--on-dark-muted);text-align:center;padding:24px 0}
-@media (max-width:860px){.qa-panel{grid-template-columns:1fr;gap:24px}.qa-form{flex-direction:column}.qa-form button{padding:12px}}
+/* Guías y preguntas */
+.guias{background:var(--palido)}
+.lista-guias{margin-top:36px;border-top:1px solid #b5ced3}
+.guia{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 32px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #b5ced3;padding:24px 0}
+.guia.con-foto{grid-template-columns:132px minmax(0,1fr) auto}
+.guia img{width:132px;height:92px;object-fit:cover;border-radius:4px}
+.guia b{display:block;font-size:21px;font-weight:650;line-height:1.3;color:var(--tinta)}
+.guia:hover b{color:var(--hondo);text-decoration:underline;text-underline-offset:4px}
+.guia span span{display:block;margin-top:4px}
+.guia em{font-style:normal;font-weight:650;color:var(--hondo);white-space:nowrap}
+.preguntas{display:grid;grid-template-columns:.8fr 1fr;gap:32px 72px;margin-top:72px}
+.preguntas h3{font:500 clamp(26px,2.6vw,34px)/1.15 var(--titulo)}
+.preguntas p{margin-top:10px}
+.preguntas form{display:flex;gap:10px;align-items:flex-end}
+.preguntas .campo{flex:1}
+.nota{min-height:26px;margin-top:10px;font-weight:550;color:var(--hondo)}
+.respuestas details{border-bottom:1px solid #b5ced3;padding:14px 0}
+.respuestas summary{font-weight:650;color:var(--tinta);cursor:pointer}
+.respuestas p{white-space:pre-line}
 
 /* Contacto */
-.contacto{background:var(--plan);color:var(--on-dark);position:relative;overflow:hidden}
-.contacto h2{color:#fff}
-.contacto h2 em{color:var(--teal-2)}
-.contacto .eyebrow{color:var(--teal-2)}
-.contacto-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.contacto p.lead{color:var(--on-dark-muted);margin-top:18px}
-.datos{margin-top:34px;display:grid;gap:0;border-top:1px solid var(--line-dark)}
-.dato{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line-dark)}
-.dato span{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark-muted)}
-.dato b,.dato a{font-weight:600;color:#fff;text-align:right}
-.dato a:hover{color:var(--teal-2)}
-.contact-form{background:var(--paper);color:var(--text);border-radius:26px;padding:clamp(24px,4vw,40px);display:grid;gap:14px}
-.contact-form h3{font-size:24px;color:var(--ink)}
-.campo{display:flex;flex-direction:column;gap:6px}
-.campo span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.campo input,.campo textarea{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:13px 14px;outline:0;transition:border-color .2s,box-shadow .2s}
-.campo input:focus,.campo textarea:focus{border-color:var(--teal-deep);box-shadow:0 0 0 3px rgba(15,158,172,.15)}
-.campo textarea{min-height:120px;resize:vertical}
-.fila2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.status-msg-contact{font-size:14px;color:var(--muted);min-height:20px}
-.note-badge{display:none;margin-top:18px;padding:14px 16px;border-radius:12px;background:rgba(93,203,211,.12);border:1px solid var(--teal-2);color:#fff}
-@media (max-width:900px){.contacto-grid{grid-template-columns:1fr;gap:40px}.fila2{grid-template-columns:1fr}}
-.pie{border-top:1px solid var(--line-dark);margin-top:clamp(56px,8vw,90px);padding-block:26px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
-.pie-links{display:flex;gap:22px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;color:var(--on-dark-muted)}
-.pie-links a:hover{color:#fff}
+.contacto-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:48px 88px;align-items:start}
+.vias{margin-top:32px}
+.vias div{padding:14px 0;border-bottom:1px solid var(--linea)}
+.vias dt{font-size:15px;color:var(--suave)}
+.vias dd{font-size:20px;font-weight:650;color:var(--tinta);overflow-wrap:anywhere}
+.vias a{text-decoration-thickness:1px;text-underline-offset:5px}
+.formulario{display:grid;gap:18px}
+.formulario .pareja{margin:0}
+.formulario fieldset{border:0;min-width:0}
+.formulario legend{font-size:15px;font-weight:600;color:var(--tinta);margin-bottom:5px}
+.formulario .boton{justify-self:start}
+.pie{background:var(--tinta);color:#c8dce0}
+.pie .ancho{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;padding-block:32px calc(32px + env(safe-area-inset-bottom,0px))}
+.pie .marca{color:#fff}.pie .marca small{color:#c8dce0}
+.pie p{font-size:15px}
+.flotante{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:25;width:58px;height:58px;display:grid;place-items:center;border-radius:50%;background:var(--hondo);color:#fff;box-shadow:0 0 0 3px #fff,0 6px 18px rgba(12,43,49,.35)}
+.flotante:hover{background:var(--tinta)}
+.flotante svg{width:29px;height:29px}
 
-/* WhatsApp flotante */
-.wsp-float{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;align-items:center;gap:10px;background:var(--teal-deep);color:#fff;padding:14px 18px 14px 16px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:0 18px 40px -12px rgba(8,32,36,.55);transition:transform .2s,background .2s}
-.wsp-float:hover{transform:translateY(-3px);background:var(--ink)}
-.wsp-float svg{width:22px;height:22px}
-@media (max-width:640px){.wsp-float span{display:none}.wsp-float{padding:15px}}
+/* Ficha */
+dialog{border:0;margin:auto;padding:0;width:min(1120px,calc(100vw - 48px));max-width:none;height:min(900px,calc(100dvh - 48px));max-height:none;border-radius:8px;background:#fff;color:var(--texto);overflow:hidden}
+dialog::backdrop{background:rgba(12,43,49,.8)}
+.ficha-rollo{height:100%;overflow:auto;overscroll-behavior:contain}
+.cerrar{position:absolute;right:14px;top:14px;z-index:6;width:46px;height:46px;border:0;border-radius:50%;background:#fff;color:var(--tinta);display:grid;place-items:center;box-shadow:0 0 0 1px var(--linea)}
+.cerrar svg{width:20px;height:20px}
+.visor{position:relative;height:min(56vh,520px);background:var(--tinta);touch-action:pan-y}
+.visor img{width:100%;height:100%;object-fit:contain}
+.tiras{display:flex;gap:6px;overflow-x:auto;padding:6px;background:var(--tinta)}
+.tiras button{flex:none;width:84px;height:60px;border:0;padding:0;opacity:.6;border-radius:3px;overflow:hidden;background:#27474e}
+.tiras button[aria-current=true]{opacity:1;box-shadow:0 0 0 2px #fff}
+.tiras button:focus-visible{outline-offset:-3px;opacity:1}
+.tiras img{width:100%;height:100%;object-fit:cover}
+.ficha-cuerpo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(290px,.8fr);gap:48px;padding:36px 44px 48px}
+.ficha-cuerpo h2{font-size:clamp(28px,3vw,38px);padding-right:40px}
+.ficha-cuerpo .precio{font-size:32px}
+.ficha-cuerpo .datos-cortos{font-size:17px;margin-top:16px}
+.descripcion{white-space:pre-line;margin-top:26px;max-width:68ch}
+.lateral table{width:100%;border-collapse:collapse;font-size:16px}
+.lateral td{padding:10px 0;border-bottom:1px solid var(--linea);vertical-align:top}
+.lateral td:first-child{color:var(--suave);padding-right:18px}
+.lateral td:last-child{font-weight:600;color:var(--tinta)}
+.acciones{display:grid;gap:10px;margin-bottom:26px}
+.acciones-dos{display:flex;gap:22px;justify-content:center;padding-top:6px}
+dialog.lectura{width:min(800px,calc(100vw - 48px))}
+.lectura .ficha-cuerpo{grid-template-columns:1fr;gap:28px}
+.lectura .acciones{margin:0;justify-content:start}
 
-/* Modal ficha */
-.modal-overlay{position:fixed;inset:0;z-index:60;background:rgba(8,32,36,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
-.modal-overlay.open{opacity:1;visibility:visible}
-.modal-box{position:relative;background:var(--paper);width:min(1080px,100%);max-height:calc(100svh - 48px);overflow:auto;border-radius:26px;transform:translateY(24px) scale(.98);transition:transform .35s ease}
-.modal-overlay.open .modal-box{transform:none}
-.modal-close{position:absolute;top:14px;right:14px;z-index:5;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:var(--ink);font-size:26px;line-height:1;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.15)}
-.modal-gallery{position:relative;aspect-ratio:16/8;background:var(--ink);touch-action:pan-y}
-.modal-gallery img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s}
-.modal-gallery img.active{opacity:1}
-.modal-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);font-size:26px;cursor:pointer}
-.m-prev{left:16px}.m-next{right:16px}
-.modal-dots{display:none}
-.modal-count{position:absolute;left:16px;bottom:16px;z-index:3;font-family:var(--mono);font-size:12px;color:#fff;background:rgba(8,32,36,.65);padding:6px 11px;border-radius:999px}
-.modal-content{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;padding:clamp(24px,4vw,44px)}
-.modal-price{font-family:var(--serif);font-weight:800;letter-spacing:-.02em;font-size:clamp(26px,3vw,36px);line-height:1.15;color:var(--ink)}
-.modal-title{font-weight:700;font-size:20px;margin-top:8px;color:var(--text)}
-.modal-loc{color:var(--muted);margin-top:4px}
-.modal-desc-label{display:block;margin-top:26px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-deep)}
-.modal-desc{margin-top:10px;color:var(--text);white-space:pre-line;line-height:1.7}
-.ficha{align-self:start;position:sticky;top:20px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px}
-.ficha-titulo{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-deep);margin-bottom:8px}
-.modal-table{width:100%;border-collapse:collapse;font-size:14px}
-.modal-table td{padding:10px 0;border-bottom:1px dashed var(--line);vertical-align:top}
-.modal-table td:first-child{color:var(--muted);padding-right:12px}
-.modal-table td:last-child{text-align:right;font-weight:600;color:var(--ink)}
-.modal-table td[colspan]{text-align:left}
-.modal-cta{display:grid;gap:10px;margin-top:18px}
-@media (max-width:860px){.modal-overlay{padding:0;align-items:flex-end}.modal-box{border-radius:22px 22px 0 0;max-height:94svh}.modal-content{grid-template-columns:1fr;gap:24px}.modal-gallery{aspect-ratio:4/3}.ficha{position:static}}
-
-/* Renovación visual — catálogo inmobiliario */
-:root{
-  --plan:#102b2a;--ink:#173b36;--ink-2:#244b44;--teal-deep:#23695e;
-  --teal:#358274;--teal-2:#bde3d6;--sand:#d7b77e;
-  --paper:#f7f6f2;--paper-2:#ebe8df;--surface:#fff;
-  --text:#26352f;--muted:#636e67;--line:rgba(23,59,54,.14);
-  --on-dark:#f0f6f3;--on-dark-muted:#b7cbc4;--line-dark:rgba(189,227,214,.22);
-  --serif:"DM Serif Display",Georgia,serif;--sans:"Manrope",system-ui,sans-serif;
+@media(max-width:1080px){
+  .grilla{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .herramientas{grid-template-columns:repeat(3,minmax(0,1fr))}.herramientas .opciones{grid-column:1/-1;max-width:460px}
+  .portada .ancho{gap:32px 44px}
+  .cifras{grid-template-columns:auto auto;justify-content:start;gap:24px 56px}
+  .claudia .ancho{gap:44px}
 }
-.wrap{max-width:1280px;padding-inline:32px}
-html{scroll-padding-top:84px}
-body{font-size:15px}
-h1,h2{font-weight:400;letter-spacing:-.035em;line-height:1.08}
-h3{font-family:var(--sans);letter-spacing:-.035em}
-h2{font-size:clamp(34px,4vw,51px)}
-.eyebrow{font-family:var(--sans);font-weight:750;letter-spacing:.12em;font-size:11px}
-.eyebrow::before{width:19px;height:2px}
-.nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);color:var(--ink)}
-.nav .wrap{height:78px}
-.brand img{width:45px;height:45px;padding:0;background:transparent;object-fit:contain}
-.nav .brand small{color:var(--teal-deep);letter-spacing:.22em}
-.nav-links{gap:24px}
-.nav-links a{color:var(--muted);font-weight:650}
-.nav-links a:hover{color:var(--teal-deep)}
-.nav-cta{background:var(--ink);color:white;padding:12px 17px;font-size:13px}
-.menu-toggle{border-color:var(--line)}.menu-toggle span{background:var(--ink)}
-.hero{background:var(--paper);color:var(--ink);isolation:isolate}
-.hero::after{display:none}
-.hero-grid{grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:30px 64px;min-height:0;padding-block:58px 38px;align-items:center}
-.hero-copy{padding:8px 0}
-.hero .eyebrow{color:var(--teal-deep)}
-.hero h1{color:var(--ink);font-weight:400;letter-spacing:-.04em;font-size:clamp(46px,5.7vw,79px);line-height:1.02;margin:20px 0 22px;max-width:14ch;text-wrap:initial}
-.hero h1 em{color:var(--teal-deep)}
-.hero-lead{color:var(--muted);font-size:17px;line-height:1.75;max-width:48ch}
-.hero-ctas{margin-top:26px}
-.btn{border-radius:9px;padding:13px 21px}
-.hero .btn-primary{background:var(--ink);color:white}
-.hero .btn-primary:hover{background:var(--teal-deep)}
-.hero .btn-ghost{color:var(--ink);border-color:var(--line);background:transparent}
-.hero .btn-ghost:hover{border-color:var(--teal-deep)}
-.lote{width:100%;max-width:none;justify-self:stretch;padding:0;background:var(--paper-2);border:0;border-radius:22px;overflow:hidden;box-shadow:0 18px 48px -28px rgba(23,59,54,.4)}
-.lote img{aspect-ratio:1.34;object-fit:cover;border-radius:0}
-.lote figcaption{position:absolute;left:16px;right:16px;bottom:16px;padding:14px 17px;background:rgba(255,255,255,.96);border-radius:12px;color:var(--ink);font-family:var(--sans);letter-spacing:0;text-transform:none;box-shadow:0 8px 32px #102b2a22;font-size:13px;flex-wrap:wrap}
-.lote figcaption b{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--teal-deep);font-weight:800}
-.buscador{grid-column:1/-1;max-width:none;margin:0;grid-template-columns:1fr 1fr 1.5fr auto;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 10px 30px -24px #173b3666;overflow:visible}
-.buscador label{padding:13px 20px;border-color:var(--line);justify-content:center}
-.buscador label span{font-family:var(--sans);letter-spacing:.06em;color:var(--muted);font-weight:750;font-size:10px}
-.buscador select,.buscador input{color:var(--ink);font-size:15px;appearance:auto;-webkit-appearance:auto}
-.buscador input::placeholder{color:var(--muted)}
-.buscador button{background:var(--teal-deep);color:#fff;padding:14px 26px;border-radius:10px;justify-content:center}
-.buscador button:hover{background:var(--ink)}
-.stats{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding-inline:0;max-width:1216px;margin:0 auto}
-.stats-wrap{padding:38px 32px 0;background:var(--paper)}
-.stat{padding:24px 26px}.stat-num{font-family:var(--sans);font-size:32px;font-weight:800}
-.stat-label{font-family:var(--sans);font-size:12px;text-transform:none;letter-spacing:0;max-width:none;margin-top:6px}
-.section{padding-block:clamp(58px,7vw,96px)}
-.section-head{margin-bottom:32px;gap:18px}
-.section-head h2{margin-top:8px}
-#propiedades{background:#fff;border:0}
-.filters{gap:8px;margin-bottom:18px}
-.filter-btn{background:white;padding:10px 15px;font-size:13px;border-radius:8px}
-.filter-btn.active{background:var(--ink)}
-.prop-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.prop-card{background:#fff;border-radius:16px;box-shadow:0 5px 20px -15px #173b3644}
-.prop-img{aspect-ratio:16/11}
-.prop-body{padding:19px;gap:7px}
-.prop-price{font-family:var(--sans);font-size:22px;letter-spacing:-.045em}
-.prop-title{font-size:16px;line-height:1.45}
-.chip{font-family:var(--sans);font-size:10px;font-weight:750;letter-spacing:.06em;padding:6px 9px}
-.chip.op{background:var(--ink);color:white}
-.prop-specs span{font-family:var(--sans);background:var(--paper);border:0;font-size:12px;padding:5px 8px}
-.prop-foot{border-top:1px solid var(--line);padding-top:13px;gap:8px;flex-wrap:wrap}
-.prop-more{font-size:13px}
-.prop-arrow:focus-visible{opacity:1}
-.about{gap:70px}
-.retrato{border-radius:20px;aspect-ratio:1.15;background:linear-gradient(145deg,#173b36,#2a584b)}
-.monograma{font-family:var(--serif);font-weight:400}
-.credencial span{font-family:var(--sans);text-transform:none;letter-spacing:0}
-.servicios{border:0;border-radius:0;background:transparent;gap:18px;overflow:visible}
-.serv{border:1px solid var(--line);border-radius:16px;background:white;padding:26px}
-.serv:last-child{border-right:1px solid var(--line)}
-.serv svg{margin:0 0 20px;width:36px;height:36px;color:var(--teal-deep)}
-.serv h3{font-size:20px}
-.testi-section{background:var(--ink)}
-.testi-card{border-radius:15px;padding:25px;background:#ffffff08}
-.testi-meta,.blog-date,.blog-tag,.campo span,.dato span,.ficha-titulo,.modal-desc-label{font-family:var(--sans);letter-spacing:.06em}
-.blog-card{border-radius:16px}.blog-body h3{line-height:1.35}
-.qa-panel,.contact-form{border-radius:18px}
-.modal-box{background:#fff;border-radius:18px}.modal-price{font-family:var(--sans);font-weight:800}
-.ficha{background:var(--paper);border-radius:14px}
-.wsp-float{background:var(--teal-deep);font-size:13px}
-.reveal,.prop-card{opacity:1;transform:none}
-@media(max-width:1100px){.nav-links{gap:15px}.hero-grid{gap:26px 40px}.prop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:920px){.nav-links{background:#fff;border-color:var(--line)}.nav-links a{border-color:var(--line)}.hero-grid{grid-template-columns:1fr 1fr;gap:26px}.hero h1{font-size:clamp(40px,6vw,58px)}.lote img{aspect-ratio:1}.about{gap:36px}}
-@media(max-width:760px){.wrap{padding-inline:20px}.nav .wrap{height:68px}.hero-grid{grid-template-columns:1fr;padding-block:34px 26px;gap:25px}.hero-copy{padding:0}.hero h1{font-size:clamp(43px,10vw,61px);max-width:15ch;margin:16px 0}.hero-lead{font-size:15px}.hero-ctas{margin-top:20px}.hero-ctas .btn{flex:0 1 auto;font-size:13px;padding:12px 14px}.buscador{grid-row:2}.lote{grid-row:3;border-radius:15px}.lote img{aspect-ratio:16/10}.lote figcaption{left:10px;right:10px;bottom:10px;padding:10px 12px;font-size:12px}.buscador{grid-template-columns:1fr 1fr;gap:0}.buscador label{padding:12px 14px}.buscador label:nth-child(2){border-right:0}.buscador label:nth-child(3){grid-column:1/-1;border-top:1px solid var(--line);border-right:0}.buscador button{grid-column:1/-1;margin:6px;padding:12px}.stats-wrap{padding:25px 20px 0}.stat{padding:17px 14px}.stat-num{font-size:27px}.stat-label{font-size:12px}.section-head .lead{font-size:15px}.serv{border:1px solid var(--line)}.prop-grid{gap:14px}.prop-body{padding:16px}.prop-price{font-size:20px}.modal-box{border-radius:18px 18px 0 0}}
-@media(max-width:540px){.prop-grid{grid-template-columns:1fr}.hero-ctas{gap:8px}.brand img{width:38px;height:38px}.brand b{font-size:14px}.brand small{font-size:9px}.dato{flex-wrap:wrap}.dato b,.dato a{text-align:left;overflow-wrap:anywhere}.section{padding-block:53px}.filters{gap:6px}.filter-btn{padding:8px 11px;font-size:12px}.qa-panel{padding:22px}.qa-form input{font-size:14px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-
-.retrato.retrato-foto{display:flex;align-items:flex-end;justify-content:center;aspect-ratio:1/1;background:radial-gradient(ellipse at 50% 44%,#46766b 0%,#244c43 52%,#173b36 100%);padding:16px 0 0;isolation:isolate}
-.retrato-foto img{width:100%;height:100%;object-fit:contain;object-position:center bottom;display:block;filter:drop-shadow(0 9px 18px rgba(16,43,42,.18))}
-@media(max-width:860px){.retrato.retrato-foto{max-width:420px;width:100%;margin-inline:auto}}
+@media(max-width:960px){
+  .abrir-menu{display:block}
+  .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;border-bottom:1px solid var(--linea);padding:8px 32px 24px}
+  .menu a:not(.boton){padding:13px 0;border-bottom:1px solid var(--linea);font-size:18px}
+  .menu .boton{margin-top:18px;min-height:50px}
+  .barra.abierta .menu{display:flex}
+}
+@media(max-width:800px){
+  html{scroll-padding-top:76px}
+  .ancho{padding-inline:20px}
+  .menu{padding-inline:20px}
+  .barra .ancho{height:68px}
+  .portada .ancho{grid-template-columns:1fr;padding-block:32px 40px;gap:32px}
+  .portada h1{font-size:clamp(42px,12.4vw,64px)}
+  .portada .intro{font-size:18px;margin-top:16px}
+  .buscador{margin-top:24px;padding:16px;max-width:none}
+  .claudia .ancho,.contacto-grid,.preguntas{grid-template-columns:minmax(0,1fr)}
+  .claudia{margin-top:70px}
+  .claudia .ancho{gap:0}
+  .claudia-foto{margin-top:-70px;padding-top:0}
+  .claudia-foto img{max-width:360px}
+  .claudia-texto{padding-block:0 56px;border-top:1px solid rgba(255,255,255,.28);padding-top:32px}
+  .tres{grid-template-columns:1fr;gap:32px;margin-top:32px}
+  .duenos{padding:28px 22px;margin-top:44px}
+  .guia,.guia.con-foto{grid-template-columns:minmax(0,1fr)}
+  .guia.con-foto img{width:100%;height:170px}
+  dialog,dialog.lectura{width:100vw;height:100dvh;border-radius:0}
+  .visor{height:min(46vh,380px)}
+  .ficha-cuerpo{grid-template-columns:minmax(0,1fr);gap:28px;padding:24px 20px 110px}
+  .ficha-cuerpo h2{padding-right:0}
+  .acciones{margin-bottom:22px}
+  #fichaWsp{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:5;box-shadow:0 0 0 14px #fff}
+}
+@media(max-width:600px){
+  .grilla{grid-template-columns:minmax(0,1fr);gap:40px}
+  .herramientas{grid-template-columns:1fr 1fr;gap:12px}.herramientas .orden{grid-column:1/-1}
+  .opciones span{padding-inline:8px}
+  .preguntas form{flex-direction:column;align-items:stretch}
+  .formulario>.pareja{grid-template-columns:1fr}
+  .formulario .boton,.duenos .boton{width:100%}
+  .formulario .opciones{display:grid;grid-template-columns:1fr 1fr}
+  .formulario .opciones label:nth-of-type(3){border-left:0}
+  .formulario .opciones label:nth-of-type(n+3){border-top:1.5px solid var(--linea)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
-<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
 </head>
 <body>
+<a class="saltar" href="#propiedades">Ir a las propiedades</a>
 
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a href="#top" class="brand" aria-label="Betancourt Propiedades, inicio">
-      <img src="images/logo_2.png" alt="">
-      <span><b>BETANCOURT</b><small>PROPIEDADES</small></span>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wsp" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.22-8.23 8.22zm4.52-6.16c-.25-.12-1.46-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></symbol>
+  <symbol id="techo" viewBox="0 0 50 32"><g fill="none" stroke="currentColor" stroke-width="2.2"><path d="M1 27 25 3l10.500 10.500V7H40v11l9 9"/><path d="M9.500 27 25 11.500 40.500 27" stroke-width="1.4"/></g><path fill="currentColor" d="M21 21h3.500v3.500H21zM25.500 21H29v3.500h-3.500zM21 25.500h3.500V29H21zM25.500 25.500H29V29h-3.500z"/></symbol>
+  <symbol id="izq" viewBox="0 0 20 20"><path d="M13 3 6 10l7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+  <symbol id="der" viewBox="0 0 20 20"><path d="m7 3 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+  <symbol id="equis" viewBox="0 0 20 20"><path d="m3 3 14 14M17 3 3 17" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+</svg>
+
+<header class="barra" id="barra">
+  <div class="ancho">
+    <a class="marca" href="#inicio" aria-label="Betancourt Propiedades, inicio">
+      <svg aria-hidden="true"><use href="#techo"/></svg><span><b>BETANCOURT</b><small>Propiedades</small></span>
     </a>
-    <nav class="nav-links" id="navLinks" aria-label="Secciones">
+    <button class="abrir-menu" id="abrirMenu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="menu" id="menu" aria-label="Secciones">
       <a href="#propiedades">Propiedades</a>
-      <a href="#quien-es">Nosotros</a>
+      <a href="#claudia">Claudia Betancourt</a>
       <a href="#servicios">Servicios</a>
-      <a href="#testimonios">Testimonios</a>
-      <a href="#blog">Blog</a>
+      <a href="#guias">Guías</a>
       <a href="#contacto">Contacto</a>
+      <a class="boton" href="#contacto" data-motivo="Vender">Publicar mi propiedad</a>
     </nav>
-    <a class="nav-cta" href="https://wa.me/56920277931" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ico-wsp"/></svg>WhatsApp
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
   </div>
 </header>
 
 <main>
-<section class="hero" id="top">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <span class="eyebrow">Corredora de propiedades · 15 años de trayectoria</span>
-      <h1>Encuentra tu <em>próximo lugar.</em></h1>
-      <p class="hero-lead">Compra, vende o arrienda con la experiencia y el respaldo de Claudia Betancourt. Asesoría inmobiliaria personalizada en la Región Metropolitana.</p>
-      <div class="hero-ctas">
-        <a href="#propiedades" class="btn btn-primary">Ver propiedades</a>
-        <a href="#contacto" class="btn btn-ghost">Hablar con una asesora</a>
-      </div>
-    </div>
-    <figure class="lote">
-      <img src="images/parcela-con-dos-casas-sector-los-eucalip-2.jpg" alt="Propiedad destacada" id="heroImg" fetchpriority="high">
-      <figcaption><b>Destacada</b><span id="heroCaption">Parcela en venta · Los Eucaliptos, Talagante</span></figcaption>
-    </figure>
-      <form class="buscador" id="searchForm" role="search" aria-label="Buscar propiedades">
-        <label><span>Operación</span>
-          <select id="searchOp">
-            <option value="">Todas</option>
-            <option value="venta">Venta</option>
-            <option value="arriendo">Arriendo</option>
-          </select>
-        </label>
-        <label><span>Tipo</span>
-          <select id="searchType">
-            <option value="">Todos</option>
-            <option value="casa">Casa</option>
-            <option value="departamento">Departamento</option>
-            <option value="terreno">Terreno</option>
-            <option value="parcela">Parcela</option>
-            <option value="comercial">Local comercial</option>
-          </select>
-        </label>
-        <label><span>Comuna o sector</span>
-          <input type="text" id="searchText" placeholder="Ej: Talagante" maxlength="60">
-        </label>
-        <button type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Buscar</button>
+<section class="portada" id="inicio">
+  <div class="ancho">
+    <div>
+      <h1>Encuentra tu próximo lugar</h1>
+      <p class="intro">Compra, vende o arrienda con la asesoría directa de Claudia Betancourt, con más de 15 años en el mercado inmobiliario.</p>
+      <form class="buscador" id="buscador" aria-label="Buscar propiedades">
+        <div class="opciones" role="radiogroup" aria-label="Operación">
+          <label><input type="radio" name="op1" value="" checked><span>Todas</span></label>
+          <label><input type="radio" name="op1" value="venta"><span>Comprar</span></label>
+          <label><input type="radio" name="op1" value="arriendo"><span>Arrendar</span></label>
+        </div>
+        <div class="pareja">
+          <label class="campo"><span>Tipo</span><select data-f="tipo"></select></label>
+          <label class="campo"><span>Comuna</span><select data-f="comuna"></select></label>
+        </div>
+        <button class="boton" type="submit" id="botonBuscar">Ver propiedades</button>
       </form>
+    </div>
+    <figure class="casa">
+      <svg viewBox="0 0 106 26" aria-hidden="true"><path d="M.500 24.300 53 .700l23.200 10.400" fill="none" stroke="currentColor" stroke-width=".7"/><path d="m85.500 15.300 20 9" fill="none" stroke="currentColor" stroke-width=".7"/></svg>
+      <div class="casa-foto"><img id="fotoPortada" src="/images/parcela-con-dos-casas-sector-los-eucalip-13.jpg" alt="" width="900" height="675" fetchpriority="high"></div>
+      <figcaption id="textoPortada">Parcela en venta, Los Eucaliptos, Talagante</figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="section" id="propiedades">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">Portafolio</span>
-        <h2>Propiedades <em>disponibles</em></h2>
+<section class="seccion" id="propiedades">
+  <div class="ancho">
+    <h2>Propiedades disponibles</h2>
+    <div class="herramientas">
+      <div class="opciones" role="radiogroup" aria-label="Operación">
+        <label><input type="radio" name="op2" value="" checked><span>Todas</span></label>
+        <label><input type="radio" name="op2" value="venta"><span>Venta</span></label>
+        <label><input type="radio" name="op2" value="arriendo"><span>Arriendo</span></label>
       </div>
-      <p class="lead">Explora el catálogo y revisa las fotografías, características y detalles de cada propiedad.</p>
+      <label class="campo"><span>Tipo</span><select data-f="tipo"></select></label>
+      <label class="campo"><span>Comuna</span><select data-f="comuna"></select></label>
+      <label class="campo orden"><span>Ordenar por</span><select data-f="orden"><option value="">Más recientes</option><option value="menor">Menor precio</option><option value="mayor">Mayor precio</option></select></label>
     </div>
-    <div class="filters reveal" role="group" aria-label="Filtrar propiedades">
-      <button class="filter-btn active" data-filter="all">Todas <i></i></button>
-      <button class="filter-btn" data-filter="venta">Venta <i></i></button>
-      <button class="filter-btn" data-filter="arriendo">Arriendo <i></i></button>
-      <button class="filter-btn" data-filter="casa">Casas <i></i></button>
-      <button class="filter-btn" data-filter="departamento">Departamentos <i></i></button>
-      <button class="filter-btn" data-filter="terreno">Terrenos <i></i></button>
-      <button class="filter-btn" data-filter="parcela">Parcelas <i></i></button>
-      <button class="filter-btn" data-filter="comercial">Comerciales <i></i></button>
-    </div>
-    <p class="results-note" id="resultsNote" aria-live="polite"></p>
-    <div class="prop-grid" id="propGrid"></div>
+    <div class="resumen"><span id="resumen" aria-live="polite">Cargando propiedades…</span><button class="enlace" id="limpiar" type="button" hidden>Quitar filtros</button></div>
+    <div class="grilla" id="grilla"></div>
+    <div class="mas"><button class="boton claro" id="verMas" type="button" hidden></button></div>
   </div>
 </section>
 
-<section class="stats-wrap" aria-label="Trayectoria">
-  <div class="wrap stats">
-    <div class="stat reveal"><div class="stat-num" data-valor="15">15</div><div class="stat-label">años en el mercado inmobiliario</div></div>
-    <div class="stat reveal"><div class="stat-num" data-valor="320" data-sufijo="+">320<sup>+</sup></div><div class="stat-label">propiedades vendidas y arrendadas</div></div>
-    <div class="stat reveal"><div class="stat-num" data-valor="98" data-sufijo="%">98<sup>%</sup></div><div class="stat-label">de clientes satisfechos</div></div>
-    <div class="stat reveal"><div class="stat-num" data-valor="45">45</div><div class="stat-label">comunas con cobertura activa</div></div>
-  </div>
-</section>
-
-<section class="section" id="quien-es">
-  <div class="wrap about">
-    <div class="retrato reveal retrato-foto">
-      <img src="images/claudia-betancourt.webp" alt="Claudia Betancourt, asesora inmobiliaria" width="900" height="900" loading="lazy" decoding="async">
-    </div>
-    <div class="reveal">
-      <span class="eyebrow">Nosotros</span>
-      <h2>¿Quién es <em>Claudia Betancourt</em>?</h2>
-      <p class="about-lead">Contador Auditor y Asesora Inmobiliaria, con más de 15 años de experiencia en el mercado inmobiliario.</p>
+<section class="claudia" id="claudia">
+  <div class="ancho">
+    <div class="claudia-foto"><img src="/images/claudia-betancourt.webp" alt="Claudia Betancourt, asesora inmobiliaria" width="900" height="900" loading="lazy" decoding="async"></div>
+    <div class="claudia-texto">
+      <h2>Claudia Betancourt</h2>
+      <p class="cargo">Contador Auditor y Asesora Inmobiliaria, con más de 15 años de experiencia en el mercado inmobiliario.</p>
       <p>A lo largo de mi trayectoria me he especializado en la intermediación de compraventas, arriendos y asesoría en inversiones, entregando un servicio profesional, transparente y personalizado.</p>
       <p>Mi compromiso es acompañar a cada cliente durante todo el proceso, brindando seguridad, confianza y soluciones adaptadas a sus necesidades, para que cada operación se desarrolle de forma eficiente y con total respaldo.</p>
-      <div class="firma">Claudia Betancourt</div>
+      <dl class="cifras">
+        <div><dt>años en el mercado</dt><dd>15</dd></div>
+        <div><dt>propiedades vendidas y arrendadas</dt><dd>320+</dd></div>
+        <div><dt>de clientes satisfechos</dt><dd>98%</dd></div>
+        <div><dt>comunas con cobertura</dt><dd>45</dd></div>
+      </dl>
     </div>
   </div>
 </section>
 
-<section class="section" id="servicios">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">Servicios</span>
-        <h2>Un servicio integral, <em>de principio a fin</em></h2>
-      </div>
-      <p class="lead">En Betancourt Propiedades acompañamos cada operación con asesoría personalizada, desde el primer contacto hasta el cierre.</p>
+<section class="seccion" id="servicios">
+  <div class="ancho">
+    <h2>Un servicio integral, de principio a fin</h2>
+    <div class="tres">
+      <article><h3>Venta, arriendo y tasación</h3><p>Venta de propiedades, arriendos, tasaciones, gestión de subsidios habitacionales y estudios de títulos.</p></article>
+      <article><h3>Asesoría legal, comercial y financiera</h3><p>Orientación legal, comercial, financiera y en inversiones inmobiliarias, para decidir con toda la información.</p></article>
+      <article><h3>Acompañamiento permanente</h3><p>Visitas, estrategia de comercialización, difusión en portales y redes, y gestión documental hasta la entrega.</p></article>
     </div>
-    <div class="servicios reveal">
-      <article class="serv">
-        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 20 7l15 12"/><path d="M9 16v17h22V16"/><path d="M17 33v-9h6v9"/></svg>
-        <h3>Venta, arriendo y tasación</h3>
-        <p>Venta de propiedades, arriendos, tasaciones, gestión de subsidios habitacionales y estudios de títulos.</p>
-      </article>
-      <article class="serv">
-        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M11 5h13l6 6v24H11z"/><path d="M24 5v6h6"/><path d="M15 19h11M15 24h11M15 29h7"/></svg>
-        <h3>Legal, comercial y financiera</h3>
-        <p>Asesoría legal, comercial, financiera y en inversiones inmobiliarias, para decidir con toda la información.</p>
-      </article>
-      <article class="serv">
-        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><circle cx="15" cy="20" r="7"/><path d="M22 20h14M31 20v5M35 20v4"/></svg>
-        <h3>Acompañamiento permanente</h3>
-        <p>Visitas a las propiedades, estrategias de comercialización, difusión en portales y redes, gestión documental y acompañamiento hasta la venta, compra, arriendo o entrega.</p>
-      </article>
+    <div class="duenos">
+      <div><h3>¿Quieres vender o arrendar tu propiedad?</h3><p>Cuéntale a Claudia dónde está y qué necesitas. Ella te contacta para coordinar una primera reunión.</p></div>
+      <a class="boton" href="#contacto" data-motivo="Vender">Publicar mi propiedad</a>
     </div>
   </div>
 </section>
 
-<section class="section testi-section" id="testimonios">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">Testimonios</span>
-        <h2>Lo que dicen quienes ya <em>encontraron su lugar</em></h2>
-      </div>
-    </div>
-    <div class="testi-grid reveal">
-      <figure class="testi-card">
-        <div class="stars" aria-label="5 de 5">★★★★★</div>
-        <blockquote>“Vendimos un terreno familiar que llevaba años parado. Nos explicaron cada paso y el proceso fue mucho más rápido de lo que esperábamos.”</blockquote>
-        <figcaption class="testi-who"><div class="avatar">MP</div><div><div class="testi-name">Marcela Pinto</div><div class="testi-meta">Venta de terreno · Til Til</div></div></figcaption>
-      </figure>
-      <figure class="testi-card">
-        <div class="stars" aria-label="5 de 5">★★★★★</div>
-        <blockquote>“Buscábamos arriendo para nuestra familia y en dos semanas ya estábamos firmando. Muy atentos y transparentes con los costos.”</blockquote>
-        <figcaption class="testi-who"><div class="avatar">RF</div><div><div class="testi-name">Rodrigo Fuentes</div><div class="testi-meta">Arriendo casa · Peñalolén</div></div></figcaption>
-      </figure>
-      <figure class="testi-card">
-        <div class="stars" aria-label="5 de 5">★★★★★</div>
-        <blockquote>“Profesionalismo desde la tasación hasta la notaría. Se nota la experiencia de quince años en cómo manejan cada detalle.”</blockquote>
-        <figcaption class="testi-who"><div class="avatar">CS</div><div><div class="testi-name">Camila Soto</div><div class="testi-meta">Compra de casa · Chicureo</div></div></figcaption>
-      </figure>
-    </div>
+<section class="seccion testimonios" id="testimonios" hidden>
+  <div class="ancho">
+    <h2>Lo que dicen sus clientes</h2>
+    <div class="tres" id="listaTestimonios"></div>
   </div>
 </section>
 
-<section class="section" id="blog">
-  <div class="wrap">
-    <div class="section-head reveal">
+<section class="seccion guias" id="guias">
+  <div class="ancho">
+    <h2>Guías para decidir con información</h2>
+    <div class="lista-guias" id="listaGuias"></div>
+    <div class="preguntas">
+      <div><h3>Pregúntale a Claudia</h3><p>Respondemos en 24 a 48 horas hábiles y publicamos aquí las respuestas que pueden servirle a otras personas.</p></div>
       <div>
-        <span class="eyebrow">Blog &amp; consultas</span>
-        <h2>Recursos para decidir <em>con información</em></h2>
-      </div>
-      <p class="lead">Artículos sobre el proceso de compra, venta y arriendo, además de un espacio para resolver tus dudas directamente.</p>
-    </div>
-    <div class="blog-grid reveal" id="blogGrid">
-      <article class="blog-card">
-        <div class="blog-img"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=700&auto=format&fit=crop" alt="Documentos y firma de contrato" loading="lazy"></div>
-        <div class="blog-body"><span class="blog-tag">Guía</span><h3>Qué revisar antes de comprar un terreno</h3><p>Deslindes, factibilidad de agua y normativa: los puntos que no puedes pasar por alto.</p><span class="blog-date">6 min de lectura</span></div>
-      </article>
-      <article class="blog-card">
-        <div class="blog-img"><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=700&auto=format&fit=crop" alt="Casa en venta con jardín" loading="lazy"></div>
-        <div class="blog-body"><span class="blog-tag">Venta</span><h3>Cómo se define el precio real de tu casa</h3><p>Los factores que usamos en Betancourt para tasar por sobre el "precio de barrio".</p><span class="blog-date">4 min de lectura</span></div>
-      </article>
-      <article class="blog-card">
-        <div class="blog-img"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=700&auto=format&fit=crop" alt="Llaves de arriendo entregadas" loading="lazy"></div>
-        <div class="blog-body"><span class="blog-tag">Arriendo</span><h3>Contratos de arriendo: cláusulas clave</h3><p>Lo que todo arrendatario y arrendador debería tener por escrito desde el día uno.</p><span class="blog-date">5 min de lectura</span></div>
-      </article>
-    </div>
-
-    <div class="qa-panel reveal">
-      <div class="qa-head">
-        <span class="eyebrow">Consultas abiertas</span>
-        <h3>Pregúntale a una asesora</h3>
-        <p>Escribe tu consulta sobre compra, venta o arriendo. Respondemos en un plazo de 24 a 48 horas hábiles y publicamos las respuestas aquí.</p>
-      </div>
-      <div>
-        <form class="qa-form" id="qaForm">
-          <input type="text" id="qaInput" placeholder="Ej: ¿Qué documentos necesito para vender un terreno heredado?" required maxlength="300" aria-label="Tu pregunta">
-          <button type="submit">Enviar pregunta</button>
+        <form id="formPregunta">
+          <label class="campo"><span>Tu pregunta</span><input id="pregunta" required maxlength="300" placeholder="¿Qué necesito para vender un terreno heredado?"></label>
+          <button class="boton" type="submit">Enviar pregunta</button>
         </form>
-        <div class="qa-list" id="qaList"><div class="qa-empty">Cargando preguntas…</div></div>
+        <p class="nota" id="notaPregunta" role="status"></p>
+        <div class="respuestas" id="respuestas"></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="seccion" id="contacto">
+  <div class="ancho contacto-grid">
+    <div>
+      <h2>Cuéntanos qué buscas</h2>
+      <p class="intro">Claudia te contacta para coordinar una primera reunión. Si prefieres, escríbele directo.</p>
+      <dl class="vias">
+        <div><dt>WhatsApp y teléfono</dt><dd><a href="https://wa.me/56920277931" target="_blank" rel="noopener">+56 9 2027 7931</a></dd></div>
+        <div><dt>Correo</dt><dd><a href="mailto:betanclaudia@gmail.com">betanclaudia@gmail.com</a></dd></div>
+        <div><dt>Horario de atención</dt><dd>Todos los días, de 9:00 a 19:00</dd></div>
+      </dl>
+    </div>
+    <form class="formulario" id="formContacto">
+      <fieldset><legend>Quiero</legend>
+        <div class="opciones">
+          <label><input type="radio" name="motivo" value="Comprar" checked><span>Comprar</span></label>
+          <label><input type="radio" name="motivo" value="Arrendar"><span>Arrendar</span></label>
+          <label><input type="radio" name="motivo" value="Vender"><span>Vender</span></label>
+          <label><input type="radio" name="motivo" value="Tasar"><span>Tasar</span></label>
+        </div>
+      </fieldset>
+      <div class="pareja">
+        <label class="campo"><span>Nombre</span><input id="cNombre" required maxlength="100" autocomplete="name"></label>
+        <label class="campo"><span>Teléfono o correo</span><input id="cContacto" required maxlength="100"></label>
+      </div>
+      <label class="campo"><span>Comuna (opcional)</span><input id="cComuna" maxlength="80"></label>
+      <label class="campo"><span>Mensaje</span><textarea id="cMensaje" required maxlength="1900"></textarea></label>
+      <button class="boton" type="submit">Enviar consulta</button>
+      <p class="nota" id="notaContacto" role="status"></p>
+    </form>
   </div>
 </section>
 </main>
 
-<footer class="section contacto on-dark" id="contacto">
-  <div class="wrap">
-    <div class="contacto-grid">
-      <div class="reveal">
-        <span class="eyebrow">Conversemos</span>
-        <h2 style="margin-top:14px">Empecemos por conocer <em>lo que buscas</em></h2>
-        <p class="lead">Cuéntanos si quieres comprar, vender o arrendar. Claudia Betancourt se pondrá en contacto contigo para coordinar una primera reunión.</p>
-        <div class="datos">
-          <div class="dato"><span>WhatsApp / Teléfono</span><a href="https://wa.me/56920277931" target="_blank" rel="noopener">+56 9 2027 7931</a></div>
-          <div class="dato"><span>Correo</span><a href="mailto:betanclaudia@gmail.com">betanclaudia@gmail.com</a></div>
-          <div class="dato"><span>Atención</span><b>Todos los días · 09:00–19:00</b></div>
-        </div>
-        <div class="note-badge" id="contactNote">✓ Tu consulta fue enviada. Te contactaremos pronto.</div>
-      </div>
-      <form class="contact-form reveal" id="contactForm">
-        <h3>Envíanos tu consulta</h3>
-        <div class="fila2">
-          <label class="campo"><span>Nombre</span><input type="text" id="contactName" required maxlength="100" autocomplete="name"></label>
-          <label class="campo"><span>Teléfono o correo</span><input type="text" id="contactInfo" required maxlength="100" autocomplete="tel"></label>
-        </div>
-        <label class="campo"><span>Comuna de interés</span><input type="text" id="contactComuna" maxlength="80"></label>
-        <label class="campo"><span>Mensaje</span><textarea id="contactMessage" placeholder="Cuéntanos qué estás buscando…" required maxlength="2000"></textarea></label>
-        <button type="submit" class="btn btn-primary" style="width:fit-content">Enviar consulta</button>
-        <div class="status-msg-contact" id="contactStatus" aria-live="polite"></div>
-      </form>
-    </div>
-    <div class="pie">
-      <a href="#top" class="brand"><img src="images/logo_3.png" alt=""><span><b>BETANCOURT</b><small>PROPIEDADES</small></span></a>
-      <div class="pie-links">
-        <a href="#propiedades">Propiedades</a>
-        <a href="https://wa.me/56920277931" target="_blank" rel="noopener">+56 9 2027 7931</a>
-        <span>© <span id="anio">2026</span> Betancourt Propiedades</span>
-      </div>
-    </div>
+<footer class="pie">
+  <div class="ancho">
+    <a class="marca" href="#inicio" aria-label="Betancourt Propiedades, volver arriba"><svg aria-hidden="true"><use href="#techo"/></svg><span><b>BETANCOURT</b><small>Propiedades</small></span></a>
+    <p>© <span id="anio">2026</span> Betancourt Propiedades. Los precios en pesos o UF marcados como aproximados son referenciales.</p>
   </div>
 </footer>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="ico-wsp" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.22-8.23 8.22zm4.52-6.16c-.25-.12-1.46-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></symbol>
-</svg>
+<a class="flotante" id="flotante" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" href="https://wa.me/56920277931?text=Hola%20Claudia%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20hacer%20una%20consulta."><svg aria-hidden="true"><use href="#wsp"/></svg></a>
 
-<a class="wsp-float" href="https://wa.me/56920277931?text=Hola%20Claudia%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ico-wsp"/></svg>
-  <span>Escríbenos por WhatsApp</span>
-</a>
+<dialog id="ficha" aria-labelledby="fichaTitulo">
+  <button class="cerrar" id="cerrarFicha" type="button" aria-label="Cerrar"><svg aria-hidden="true"><use href="#equis"/></svg></button>
+  <div class="ficha-rollo" id="fichaRollo"></div>
+</dialog>
 
-<div class="modal-overlay" id="propModal" role="dialog" aria-modal="true" aria-labelledby="modalPrice">
-  <div class="modal-box">
-    <button class="modal-close" id="modalClose" type="button" aria-label="Cerrar">&times;</button>
-    <div class="modal-gallery" id="modalGallery"></div>
-    <div class="modal-content">
-      <div>
-        <div class="modal-price" id="modalPrice"></div>
-        <div class="modal-title" id="modalTitle"></div>
-        <div class="modal-loc" id="modalLoc"></div>
-        <span class="modal-desc-label" id="modalDescLabel">Descripción</span>
-        <div class="modal-desc" id="modalDesc"></div>
-      </div>
-      <aside class="ficha">
-        <div class="ficha-titulo" id="fichaTitulo">Ficha técnica</div>
-        <table class="modal-table" id="modalTable"></table>
-        <div class="modal-cta">
-          <a class="btn btn-primary" id="modalWsp" href="#" target="_blank" rel="noopener">Consultar por WhatsApp</a>
-          <a class="btn btn-ghost" href="#contacto" id="modalContact">Agendar una visita</a>
-        </div>
-      </aside>
-    </div>
-  </div>
-</div>
+<noscript><p style="padding:20px">Para ver las propiedades activa JavaScript, o escríbenos al +56 9 2027 7931.</p></noscript>
 
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
 <script>
-  // Menú del celular
-  const nav = document.getElementById('nav');
-  const menuToggle = document.getElementById('menuToggle');
-  function setMenu(open){
-    nav.classList.toggle('open', open);
-    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-  }
-  menuToggle.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
-  document.getElementById('navLinks').addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
-  document.getElementById('anio').textContent = new Date().getFullYear();
+const $ = id => document.getElementById(id);
+const WHATSAPP = '56920277931';
+const linkWhatsApp = t => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t);
+// Todo lo que viene de Firestore pasa por esc() antes de insertarse como HTML.
+const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sinTildes = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
-  // Datos de contacto en un solo lugar (se usan en el botón de WhatsApp y en las fichas).
-  const WHATSAPP = '56920277931';
-  function linkWhatsApp(mensaje){
-    return 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(mensaje);
-  }
-
-  // Escapa texto antes de insertarlo como HTML: las propiedades, entradas de
-  // blog y preguntas vienen de Firestore (y las preguntas las escriben
-  // visitantes), así que nunca se insertan tal cual.
-  function esc(v){
-    return String(v == null ? '' : v)
-      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
-      .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
-  }
-
-  // Property data — 4 propiedades reales cargadas inicialmente en el código.
-  // Las que se agreguen desde el panel de administración se cargan además
-  // desde Firestore (ver más abajo) y se muestran primero.
-  let properties = [
-    {type:'casa', label:'Casa', title:'Casa en arriendo, calle Seis Oriente', loc:'Peñalolén, Región Metropolitana', price:'$1.060.000 / mes (UF 25,94)', specs:'4 dorm · 2 baños · 90 m² · 1 estac.', images: ["images/casa-en-arriendo-calle-seis-oriente-1.jpg", "images/casa-en-arriendo-calle-seis-oriente-2.jpg", "images/casa-en-arriendo-calle-seis-oriente-3.jpg", "images/casa-en-arriendo-calle-seis-oriente-4.jpg", "images/casa-en-arriendo-calle-seis-oriente-5.jpg", "images/casa-en-arriendo-calle-seis-oriente-6.jpg", "images/casa-en-arriendo-calle-seis-oriente-7.jpg", "images/casa-en-arriendo-calle-seis-oriente-8.jpg", "images/casa-en-arriendo-calle-seis-oriente-9.jpg", "images/casa-en-arriendo-calle-seis-oriente-10.jpg", "images/casa-en-arriendo-calle-seis-oriente-11.jpg", "images/casa-en-arriendo-calle-seis-oriente-12.jpg"], coord: null, details:[
+/* ---------- Propiedades incluidas en el código ----------
+   Las del panel de administración se cargan de Firestore y van primero. */
+const PROPIEDADES_FIJAS = [
+    {id:'calle-seis-oriente', type:'casa', label:'Casa', title:'Casa en arriendo, calle Seis Oriente', loc:'Peñalolén, Región Metropolitana', price:'$1.060.000 / mes (UF 25,94)', specs:'4 dorm · 2 baños · 90 m² · 1 estac.', images: ["/images/casa-en-arriendo-calle-seis-oriente-8.jpg", "/images/casa-en-arriendo-calle-seis-oriente-2.jpg", "/images/casa-en-arriendo-calle-seis-oriente-3.jpg", "/images/casa-en-arriendo-calle-seis-oriente-4.jpg", "/images/casa-en-arriendo-calle-seis-oriente-5.jpg", "/images/casa-en-arriendo-calle-seis-oriente-6.jpg", "/images/casa-en-arriendo-calle-seis-oriente-7.jpg", "/images/casa-en-arriendo-calle-seis-oriente-1.jpg", "/images/casa-en-arriendo-calle-seis-oriente-9.jpg", "/images/casa-en-arriendo-calle-seis-oriente-10.jpg", "/images/casa-en-arriendo-calle-seis-oriente-11.jpg", "/images/casa-en-arriendo-calle-seis-oriente-12.jpg"], coord: null, details:[
       ['M² totales','90 m²'],['M² útiles','90 m²'],['Dormitorios','4'],['Baños','2'],
       ['Antigüedad','36 años'],['Orientación','Nororiente'],['Estacionamientos','1'],['Bodegas','0'],
       ['Tipo de cocina','Cerrada'],['Calefacción','Sin calefacción']
@@ -759,7 +494,7 @@ La casa ha sido recientemente pintada y se han realizado trabajos de mantención
 Cuenta con cocina independiente, con espacio y mobiliario de cocina. Existe la posibilidad de entregar la propiedad equipada con cocina, refrigerador y lavadora. En el exterior cuenta con jardín e invernadero implementado con riego para su mantención durante todo el año.
 
 Cercano a: parque, transporte público, zona comercial, zona de entretenimiento, centro de salud y universidad o colegio. Cuenta con patio trasero y riego automático.`},
-    {type:'terreno', label:'Parcela', title:'Parcela con dos casas, sector Los Eucaliptos', loc:'Talagante, Región Metropolitana', price:'UF 10.050 ($410.715.159)', specs:'6.000 m² · 5 dorm · 4 baños · 2 casas', images: ["images/parcela-con-dos-casas-sector-los-eucalip-1.jpg", "images/parcela-con-dos-casas-sector-los-eucalip-2.jpg", "images/parcela-con-dos-casas-sector-los-eucalip-3.jpg", "images/parcela-con-dos-casas-sector-los-eucalip-4.jpg", "images/parcela-con-dos-casas-sector-los-eucalip-5.jpg", "images/parcela-con-dos-casas-sector-los-eucalip-6.jpg", "images/parcela-con-dos-casas-sector-los-eucalip-7.jpg", "images/parcela-con-dos-casas-sector-los-eucalip-8.jpg", "images/parcela-con-dos-casas-sector-los-eucalip-9.jpg", "images/parcela-con-dos-casas-sector-los-eucalip-10.jpg", "images/parcela-con-dos-casas-sector-los-eucalip-11.jpg", "images/parcela-con-dos-casas-sector-los-eucalip-12.jpg","images/parcela-con-dos-casas-sector-los-eucalip-13.jpg","images/parcela-con-dos-casas-sector-los-eucalip-14.jpg","images/parcela-con-dos-casas-sector-los-eucalip-15.jpg","images/parcela-con-dos-casas-sector-los-eucalip-16.jpg","images/parcela-con-dos-casas-sector-los-eucalip-17.jpg","images/parcela-con-dos-casas-sector-los-eucalip-18.jpg","images/parcela-con-dos-casas-sector-los-eucalip-19.jpg","images/parcela-con-dos-casas-sector-los-eucalip-20.jpg","images/parcela-con-dos-casas-sector-los-eucalip-21.jpg","images/parcela-con-dos-casas-sector-los-eucalip-22.jpg","images/parcela-con-dos-casas-sector-los-eucalip-23.jpg","images/parcela-con-dos-casas-sector-los-eucalip-24.jpg","images/parcela-con-dos-casas-sector-los-eucalip-25.jpg","images/parcela-con-dos-casas-sector-los-eucalip-26.jpg"], coord: null, details:[
+    {id:'parcela-los-eucaliptos', type:'terreno', label:'Parcela', title:'Parcela con dos casas, sector Los Eucaliptos', loc:'Talagante, Región Metropolitana', price:'UF 10.050 ($410.715.159)', specs:'6.000 m² · 5 dorm · 4 baños · 2 casas', images: ["/images/parcela-con-dos-casas-sector-los-eucalip-13.jpg", "/images/parcela-con-dos-casas-sector-los-eucalip-2.jpg", "/images/parcela-con-dos-casas-sector-los-eucalip-3.jpg", "/images/parcela-con-dos-casas-sector-los-eucalip-4.jpg", "/images/parcela-con-dos-casas-sector-los-eucalip-5.jpg", "/images/parcela-con-dos-casas-sector-los-eucalip-6.jpg", "/images/parcela-con-dos-casas-sector-los-eucalip-7.jpg", "/images/parcela-con-dos-casas-sector-los-eucalip-8.jpg", "/images/parcela-con-dos-casas-sector-los-eucalip-9.jpg", "/images/parcela-con-dos-casas-sector-los-eucalip-10.jpg", "/images/parcela-con-dos-casas-sector-los-eucalip-11.jpg", "/images/parcela-con-dos-casas-sector-los-eucalip-12.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-1.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-14.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-15.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-16.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-17.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-18.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-19.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-20.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-21.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-22.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-23.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-24.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-25.jpg","/images/parcela-con-dos-casas-sector-los-eucalip-26.jpg"], coord: null, details:[
       ['Superficie del terreno','6.000 m²'],['Casa principal','~200 m² útiles · 5 dormitorios · 4 baños'],
       ['Segunda casa','100 m² · 3 dormitorios · 2 baños'],['Dormitorio principal','En suite con walk-in closet'],
       ['Otros ambientes','Sala de estar, sala de juegos, home office, logía, baño de visitas, bodega'],
@@ -773,16 +508,16 @@ La vivienda está orientada al nororiente y cuenta con calefacción mediante est
 
 Los espacios exteriores son uno de los principales atractivos: terraza y patio amplios, un quincho para encuentros familiares, piscina y jacuzzi, y una zona de niños.
 
-Se ubica en el parad ero 38 de Lonquén sur por calle Los Eucaliptos, comuna de Talagante, con buena proximidad a transporte público, zonas comerciales y de entretención, además de acceso cercano a clínicas y colegios.
+Se ubica en el paradero 38 de Lonquén sur por calle Los Eucaliptos, comuna de Talagante, con buena proximidad a transporte público, zonas comerciales y de entretención, además de acceso cercano a clínicas y colegios.
 
 Precio de venta: UF 10.050. Comisión de corretaje de 2,0% sobre el valor de la operación. La propiedad se vende a puerta cerrada con todos sus enseres.`},
-    {type:'terreno', label:'Terreno', title:'Hermosa parcela en venta, ubicación inmejorable', loc:'El Oliveto 2568, Talagante, Región Metropolitana', price:'UF 4.500', specs:'5.000 m² · Condominio Las Palmas V · Portón eléctrico y vigilancia', images: [
-      "images/hermosa-parcela-en-venta-ubicacion-inmej-1.jpg",
-      "images/hermosa-parcela-en-venta-ubicacion-inmej-2.jpg",
-      "images/hermosa-parcela-en-venta-ubicacion-inmej-3.jpg",
-      "images/hermosa-parcela-en-venta-ubicacion-inmej-4.jpg",
-      "images/hermosa-parcela-en-venta-ubicacion-inmej-5.jpg",
-      "images/hermosa-parcela-en-venta-ubicacion-inmej-6.jpg"
+    {id:'parcela-el-oliveto', type:'terreno', label:'Terreno', title:'Hermosa parcela en venta, ubicación inmejorable', loc:'El Oliveto 2568, Talagante, Región Metropolitana', price:'UF 4.500', specs:'5.000 m² · Condominio Las Palmas V · Portón eléctrico y vigilancia', images: [
+      "/images/hermosa-parcela-en-venta-ubicacion-inmej-5.jpg",
+      "/images/hermosa-parcela-en-venta-ubicacion-inmej-2.jpg",
+      "/images/hermosa-parcela-en-venta-ubicacion-inmej-3.jpg",
+      "/images/hermosa-parcela-en-venta-ubicacion-inmej-4.jpg",
+      "/images/hermosa-parcela-en-venta-ubicacion-inmej-1.jpg",
+      "/images/hermosa-parcela-en-venta-ubicacion-inmej-6.jpg"
     ], coord: null, details:[
       ['Superficie','5.000 m²'],['Precio CLP referencial','$183.902.310'],['Condominio','Las Palmas V, El Oliveto'],
       ['Orientación','Oriente (sol de salida a atardecer)'],['Servicios','Luz, agua potable, agua de riego y fibra óptica subterráneos'],
@@ -800,501 +535,448 @@ Cuenta con portón de ingreso principal eléctrico vehicular de 6 metros de anch
 Portón de acceso controlado, sistema de televigilancia monitoreado online por cada residente, alarma de emergencia comunitaria y apertura de portón con control remoto vía red GSM (celular).
 
 Hermosa vista hacia el club y excelente ubicación dentro del condominio. Cuenta con estudio de suelo.`},
-    {type:'comercial', label:'Local comercial', title:'Bodega industrial equipada para rent a car y flotas', loc:'Av. Américo Vespucio 0100, Pudahuel, Región Metropolitana', price:'UF 240 / mes', specs:'3.500 m² · Taller con elevadores · Bodega y oficinas · A 8 min del aeropuerto', images: [
-      "images/bodega-industrial-equipada-para-rent-a-c-1.jpg",
-      "images/bodega-industrial-equipada-para-rent-a-c-2.jpg",
-      "images/bodega-industrial-equipada-para-rent-a-c-3.jpg",
-      "images/bodega-industrial-equipada-para-rent-a-c-4.jpg",
-      "images/bodega-industrial-equipada-para-rent-a-c-5.jpg",
-      "images/bodega-industrial-equipada-para-rent-a-c-6.jpg",
-      "images/bodega-industrial-equipada-para-rent-a-c-7.jpg"
+    {id:'bodega-pudahuel', type:'comercial', label:'Local comercial', title:'Bodega industrial equipada para rent a car y flotas', loc:'Av. Américo Vespucio 0100, Pudahuel, Región Metropolitana', price:'UF 240 / mes', specs:'3.500 m² · Taller con elevadores · Bodega y oficinas · A 8 min del aeropuerto', images: [
+      "/images/bodega-industrial-equipada-para-rent-a-c-1.jpg",
+      "/images/bodega-industrial-equipada-para-rent-a-c-2.jpg",
+      "/images/bodega-industrial-equipada-para-rent-a-c-3.jpg",
+      "/images/bodega-industrial-equipada-para-rent-a-c-4.jpg",
+      "/images/bodega-industrial-equipada-para-rent-a-c-5.jpg",
+      "/images/bodega-industrial-equipada-para-rent-a-c-6.jpg",
+      "/images/bodega-industrial-equipada-para-rent-a-c-7.jpg"
     ], coord: null, details:[
       ['Superficie total','3.500 m²'],['Superficie útil','3.500 m²'],['Gastos comunes','$0'],
       ['Antigüedad','6 años'],['Orientación','Nororiente'],['Cercano a','Parque, Transporte público']
     ], description:`Espacio industrial de 3.500 metros cuadrados ya habilitado para operaciones logísticas de rent a car, flota de vehículos, entre otros. A 8 minutos del aeropuerto de Santiago, esta propiedad ofrece todo lo necesario para llegar e instalarse: amplio patio, bodega y oficinas.
 
 Base operativa lista para rent a car y flotas: una oportunidad única sin incurrir en costos de implementación, ideal para empresas de rent a car, leasing, logística de vehículos y flotas corporativas. Cuenta con taller con elevadores de dos columnas, bodega de repuestos enrejada, oficinas administrativas equipadas, sala de espera/recepción y baños. Infraestructura ya probada y en funcionamiento.`},
-  ];
+];
 
-  /* =========================================================================
-     CONEXIÓN CON FIREBASE — carga las propiedades reales publicadas desde
-     el panel de administración (admin.html). Si por algún motivo no hay
-     conexión, el sitio sigue mostrando las 4 propiedades reales del código.
-     ========================================================================= */
-  const firebaseConfig = {
+/* ---------- Lectura de los datos del aviso ---------- */
+// Venta o arriendo: campo "operacion" del panel, o se deduce del tipo, título o precio.
+function operacionDe(p){
+  if (p.operacion) return p.operacion;
+  if (p.type === 'venta' || p.type === 'arriendo') return p.type;
+  return /arriend|\/\s*mes/i.test((p.title || '') + ' ' + (p.price || '')) ? 'arriendo' : 'venta';
+}
+const TIPOS = [
+  ['casa', 'Casas', /casa/], ['departamento', 'Departamentos', /departamento|depto/],
+  ['parcela', 'Parcelas', /parcela/], ['terreno', 'Terrenos y sitios', /terreno|sitio/],
+  ['comercial', 'Locales, oficinas y bodegas', /comercial|local|oficina|bodega|galpon/]
+];
+function esTipo(p, clave){
+  const t = TIPOS.find(x => x[0] === clave);
+  if (t[2].test(sinTildes(p.type + ' ' + (p.label || '')))) return true;
+  // El título también cuenta, salvo "casa" (hay parcelas "con dos casas").
+  return clave !== 'casa' && t[2].test(sinTildes(p.title));
+}
+const COMUNAS = 'Alhué,Buin,Calera de Tango,Cerrillos,Cerro Navia,Colina,Conchalí,Curacaví,El Bosque,El Monte,Estación Central,Huechuraba,Independencia,Isla de Maipo,La Cisterna,La Florida,La Granja,La Pintana,La Reina,Lampa,Las Condes,Lo Barnechea,Lo Espejo,Lo Prado,Macul,Maipú,María Pinto,Melipilla,Ñuñoa,Padre Hurtado,Paine,Pedro Aguirre Cerda,Peñaflor,Peñalolén,Pirque,Providencia,Pudahuel,Puente Alto,Quilicura,Quinta Normal,Recoleta,Renca,San Bernardo,San Joaquín,San José de Maipo,San Miguel,San Pedro,San Ramón,Santiago,Talagante,Tiltil,Til Til,Vitacura,Viña del Mar,Concón,Quilpué,Villa Alemana,Limache,Olmué,Quillota,La Calera,Quintero,Puchuncaví,Casablanca,Algarrobo,El Quisco,El Tabo,Cartagena,San Antonio,Santo Domingo,Los Andes,San Felipe,Valparaíso,Rancagua,Machalí,Pichilemu,Navidad,Curicó,Talca,Chillán,Concepción,Temuco,Villarrica,Pucón,Valdivia,Puerto Varas,Puerto Montt,La Serena,Coquimbo'.split(',').map(c => [c, sinTildes(c)]);
+// Reconoce la comuna como un tramo entre comas, o al final de "calle 123 Comuna".
+// Así "Av. Quebrada de Macul 8421" no se confunde con la comuna de Macul.
+function comunaDe(p){
+  for (const tramo of sinTildes(p.loc).split(',').map(s => s.trim())) {
+    const c = COMUNAS.find(x => tramo === x[1] || (/\d/.test(tramo) && new RegExp('\\d\\S*\\s+' + x[1] + '$').test(tramo)));
+    if (c) return c[0];
+  }
+  return '';
+}
+const lugarDe = p => String(p.loc || '').replace(/,?\s*(Regi[oó]n Metropolitana|Chile)\b/gi, '').replace(/[,\s]+$/, '');
+// "Casa en venta" se repite en varios avisos: si el título es genérico, se le agrega la comuna.
+function tituloDe(p){
+  const t = String(p.title || p.label || 'Propiedad').trim(), c = comunaDe(p);
+  return c && t.length < 34 && !sinTildes(t).includes(sinTildes(c)) ? t + (/ en (venta|arriendo)$/i.test(t) ? ', ' : ' en ') + c : t;
+}
+const datosDe = p => String(p.specs || '').split(/\s*[·•]\s*/).filter(Boolean);
+const fotosDe = p => (p.images && p.images.length) ? p.images : (p.img ? [p.img] : []);
+
+// Precio: reconoce "$ 461.858.685 UF 11.300", "UF 10.050 ($410.715.159)", "$ 4.087.245 / 100 uf"…
+const numero = s => parseFloat(s.replace(/\./g, '').replace(',', '.'));
+function precioDe(p){
+  const t = String(p.price || '');
+  const uf = t.match(/UF\s*(\d[\d.]*(?:,\d+)?)/i) || t.match(/(\d[\d.]*(?:,\d+)?)\s*UF/i);
+  const clp = t.match(/\$\s*(\d[\d.]*)/);
+  return {texto: t, uf: uf ? numero(uf[1]) : 0, clp: clp ? numero(clp[1]) : 0};
+}
+const fmt = n => n.toLocaleString('es-CL', {maximumFractionDigits: 2, useGrouping: 'always'});
+function precioHTML(p){
+  const x = precioDe(p), mes = operacionDe(p) === 'arriendo' ? ' <small>al mes</small>' : '';
+  if (!x.uf && !x.clp) return `<p class="precio">${esc(x.texto || 'Consultar precio')}</p>`;
+  // El valor redondo es el pactado; el otro es su conversión.
+  const manda = x.uf && (!x.clp || Number.isInteger(x.uf)) ? 'uf' : 'clp';
+  const uf = 'UF ' + fmt(x.uf), clp = '$' + fmt(x.clp);
+  const otro = manda === 'uf' ? (x.clp ? clp : '') : (x.uf ? uf : '');
+  return `<p class="precio">${manda === 'uf' ? uf : clp}${mes}</p>${otro ? `<p class="precio-ref">Aprox. ${otro}</p>` : ''}`;
+}
+// Para ordenar se lleva todo a UF con la conversión que traen los propios avisos.
+let valorUF = 40000;
+const enUF = p => { const x = precioDe(p); return x.uf || (x.clp ? x.clp / valorUF : null); };
+
+/* ---------- Catálogo ---------- */
+let propiedades = [], cargando = true;
+const POR_PAGINA = matchMedia('(max-width:600px)').matches ? 6 : 9;
+const filtro = {op: '', tipo: '', comuna: '', orden: ''};
+let visibles = POR_PAGINA;
+
+const pasa = (p, f) => (!f.op || operacionDe(p) === f.op) && (!f.tipo || esTipo(p, f.tipo)) && (!f.comuna || comunaDe(p) === f.comuna);
+function resultado(){
+  const l = propiedades.filter(p => pasa(p, filtro));
+  if (filtro.orden) l.sort((a, b) => {
+    const x = enUF(a), y = enUF(b);
+    if (x === null || y === null) return (x === null) - (y === null);
+    return filtro.orden === 'menor' ? x - y : y - x;
+  });
+  return l;
+}
+const cuantas = n => n === 1 ? '1 propiedad' : n + ' propiedades';
+
+function pintarControles(){
+  document.querySelectorAll('[name=op1],[name=op2]').forEach(r => r.checked = r.value === filtro.op);
+  const tipos = TIPOS.filter(t => t[0] === filtro.tipo || propiedades.some(p => esTipo(p, t[0])));
+  const comunas = [...new Set(propiedades.map(comunaDe).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es'));
+  const html = {
+    tipo: '<option value="">Todos</option>' + tipos.map(t => `<option value="${t[0]}">${t[1]}</option>`).join(''),
+    comuna: '<option value="">Todas</option>' + comunas.map(c => `<option>${esc(c)}</option>`).join('')
+  };
+  document.querySelectorAll('select[data-f]').forEach(s => {
+    const f = s.dataset.f;
+    if (html[f] && s.dataset.html !== html[f]) { s.innerHTML = html[f]; s.dataset.html = html[f]; }
+    s.value = filtro[f];
+  });
+}
+function tarjeta(p){
+  const fotos = fotosDe(p), op = operacionDe(p), t = tituloDe(p), lugar = lugarDe(p), i = propiedades.indexOf(p);
+  return `<article class="aviso" data-i="${i}">
+    <div class="aviso-foto" data-k="0">
+      ${fotos.length ? `<img src="${esc(fotos[0])}" alt="${esc(t)}" loading="lazy" decoding="async">` : ''}
+      <button class="abrir" type="button" tabindex="-1" aria-hidden="true"></button>
+      <span class="operacion ${op}">${op === 'arriendo' ? 'Arriendo' : 'Venta'}</span>
+      ${fotos.length > 1 ? `<span class="conteo">1 de ${fotos.length}</span>
+      <button class="flecha atras" type="button" aria-label="Foto anterior"><svg aria-hidden="true"><use href="#izq"/></svg></button>
+      <button class="flecha sig" type="button" aria-label="Foto siguiente"><svg aria-hidden="true"><use href="#der"/></svg></button>` : ''}
+    </div>
+    ${precioHTML(p)}
+    <h3>${esc(t)}</h3>
+    ${lugar ? `<p class="lugar">${esc(lugar)}</p>` : ''}
+    <ul class="datos-cortos">${datosDe(p).map(d => `<li>${esc(d)}</li>`).join('')}</ul>
+    <div class="aviso-pie"><button class="enlace ver" type="button" aria-label="Ver detalles de ${esc(t)}">Ver detalles</button>
+    <a class="enlace" href="${esc(linkWhatsApp(mensajeDe(p)))}" target="_blank" rel="noopener">Consultar por WhatsApp</a></div>
+  </article>`;
+}
+function pintar(){
+  pintarControles();
+  if (cargando) {
+    $('grilla').innerHTML = '<div aria-hidden="true"><div class="fantasma f"></div><div class="fantasma a"></div><div class="fantasma b"></div></div>'.repeat(3);
+    return;
+  }
+  const l = resultado(), conFiltro = filtro.op || filtro.tipo || filtro.comuna;
+  $('resumen').textContent = l.length ? cuantas(l.length) : 'Sin resultados';
+  $('limpiar').hidden = !conFiltro;
+  $('botonBuscar').textContent = l.length ? 'Ver ' + cuantas(l.length) : 'Sin resultados con estos filtros';
+  $('grilla').innerHTML = l.slice(0, visibles).map(tarjeta).join('') ||
+    '<div class="vacio"><h3>No hay propiedades con esos filtros</h3><p>Cuéntale a Claudia qué buscas y te avisa cuando aparezca algo así.</p><a class="boton" href="#contacto">Contar qué busco</a></div>';
+  $('verMas').hidden = l.length <= visibles;
+  $('verMas').textContent = 'Ver ' + (l.length - visibles) + ' más';
+}
+function cambiar(clave, valor){ filtro[clave] = valor; visibles = POR_PAGINA; pintar(); }
+document.addEventListener('change', e => {
+  if (/^op[12]$/.test(e.target.name)) cambiar('op', e.target.value);
+  else if (e.target.dataset.f) cambiar(e.target.dataset.f, e.target.value);
+});
+$('buscador').addEventListener('submit', e => { e.preventDefault(); $('propiedades').scrollIntoView(); });
+$('limpiar').addEventListener('click', () => { filtro.op = filtro.tipo = filtro.comuna = ''; visibles = POR_PAGINA; pintar(); });
+$('verMas').addEventListener('click', () => {
+  const desde = visibles; visibles = 999; pintar();
+  const s = $('grilla').children[desde]; if (s) s.querySelector('.ver').focus({preventScroll: true});
+});
+
+// Deslizar con el dedo
+function deslizable(el, mover){
+  let x = null, y = 0;
+  el.addEventListener('touchstart', e => { x = e.touches[0].clientX; y = e.touches[0].clientY; }, {passive: true});
+  el.addEventListener('touchend', e => {
+    if (x === null) return;
+    const dx = e.changedTouches[0].clientX - x, dy = e.changedTouches[0].clientY - y; x = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) mover(e, dx < 0 ? 1 : -1);
+  });
+}
+// Las tarjetas cargan solo la foto que se está mirando (antes se bajaban todas las del catálogo).
+function moverTarjeta(caja, dir){
+  const fotos = fotosDe(propiedades[caja.closest('.aviso').dataset.i]);
+  if (fotos.length < 2) return;
+  const k = (+caja.dataset.k + dir + fotos.length) % fotos.length;
+  caja.dataset.k = k;
+  caja.querySelector('img').src = fotos[k];
+  caja.querySelector('.conteo').textContent = `${k + 1} de ${fotos.length}`;
+}
+deslizable($('grilla'), (e, dir) => { const c = e.target.closest('.aviso-foto'); if (c) moverTarjeta(c, dir); });
+$('grilla').addEventListener('click', e => {
+  const f = e.target.closest('.flecha');
+  if (f) return moverTarjeta(f.closest('.aviso-foto'), f.classList.contains('sig') ? 1 : -1);
+  if (e.target.closest('.ver,.abrir')) {
+    const a = e.target.closest('.aviso');
+    abrirPropiedad(propiedades[a.dataset.i], +a.querySelector('.aviso-foto').dataset.k);
+  }
+});
+
+/* ---------- Ficha ----------
+   Cada propiedad tiene su enlace (?propiedad=…) para compartirla, y el botón
+   "atrás" del celular cierra la ficha en vez de salir de la página. */
+const ficha = $('ficha'), rollo = $('fichaRollo');
+let actual = null, foto = 0, alCerrar = null, devolver = null;
+const enlaceDe = p => location.origin + location.pathname + '?propiedad=' + encodeURIComponent(p.id);
+const mensajeDe = p => `Hola Claudia, me interesa la propiedad "${tituloDe(p)}"${lugarDe(p) ? ' (' + lugarDe(p) + ')' : ''}. ${enlaceDe(p)}`;
+
+function mostrar(clase, html, url){
+  devolver = document.activeElement;
+  ficha.className = clase;
+  rollo.innerHTML = html;
+  if (url !== false) history.pushState({ficha: 1}, '', url || location.href);
+  document.body.classList.add('fijo');
+  if (!ficha.open) ficha.showModal();
+  rollo.scrollTop = 0;
+}
+function abrirPropiedad(p, k = 0, historial = true){
+  if (!p) return;
+  actual = p;
+  const fotos = fotosDe(p), t = tituloDe(p), lugar = lugarDe(p);
+  // Los detalles pueden venir como [clave, valor] o {key, value} (panel).
+  const filas = (p.details || []).map(d => Array.isArray(d) ? d : [d.key, d.value]).filter(d => d[0] || d[1]);
+  mostrar('', `
+    ${fotos.length ? `<div class="visor" id="visor"><img alt="">${fotos.length > 1 ? `
+      <button class="flecha atras" type="button" aria-label="Foto anterior"><svg aria-hidden="true"><use href="#izq"/></svg></button>
+      <button class="flecha sig" type="button" aria-label="Foto siguiente"><svg aria-hidden="true"><use href="#der"/></svg></button>
+      <span class="conteo"></span>` : ''}</div>` : ''}
+    ${fotos.length > 1 ? `<div class="tiras">${fotos.map((f, i) => `<button type="button" data-foto="${i}" aria-label="Foto ${i + 1}"><img src="${esc(f)}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>` : ''}
+    <div class="ficha-cuerpo">
+      <div>
+        <h2 id="fichaTitulo">${esc(t)}</h2>
+        ${lugar ? `<p class="lugar">${esc(lugar)}</p>` : ''}
+        ${precioHTML(p)}
+        <ul class="datos-cortos"><li>${operacionDe(p) === 'arriendo' ? 'Arriendo' : 'Venta'}</li>${datosDe(p).map(d => `<li>${esc(d)}</li>`).join('')}</ul>
+        <p class="descripcion">${esc(p.description || 'Escríbele a Claudia para conocer más detalles de esta propiedad.')}</p>
+      </div>
+      <aside class="lateral">
+        <div class="acciones">
+          <a class="boton" id="fichaWsp" href="${esc(linkWhatsApp(mensajeDe(p) + ' ¿Podemos coordinar una visita?'))}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wsp"/></svg>Consultar por WhatsApp</a>
+          <button class="boton claro" id="fichaVisita" type="button">Agendar una visita</button>
+          <div class="acciones-dos"><button class="enlace" id="fichaCompartir" type="button">Compartir</button>
+          ${lugar ? `<a class="enlace" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.loc)}" target="_blank" rel="noopener">Ver en el mapa</a>` : ''}</div>
+          <p class="nota" id="notaCompartir" role="status" style="text-align:center;min-height:0;margin:0"></p>
+        </div>
+        ${filas.length ? `<table><tbody>${filas.map(f => `<tr><td>${esc(f[0])}</td><td>${esc(f[1])}</td></tr>`).join('')}</tbody></table>` : ''}
+      </aside>
+    </div>`, historial ? enlaceDe(p) : false);
+  verFoto(k);
+}
+function verFoto(k){
+  const v = $('visor'); if (!v) return;
+  const fotos = fotosDe(actual), n = fotos.length;
+  foto = (k + n) % n;
+  const img = v.querySelector('img');
+  img.src = fotos[foto]; img.alt = `${tituloDe(actual)}, foto ${foto + 1} de ${n}`;
+  if (n < 2) return;
+  v.querySelector('.conteo').textContent = `${foto + 1} de ${n}`;
+  new Image().src = fotos[(foto + 1) % n];
+  const tiras = rollo.querySelector('.tiras');
+  [...tiras.children].forEach((b, i) => b.setAttribute('aria-current', i === foto));
+  const b = tiras.children[foto];
+  tiras.scrollLeft = b.offsetLeft - tiras.offsetLeft - (tiras.clientWidth - b.offsetWidth) / 2;
+}
+function cerrarVista(){
+  if (ficha.open) ficha.close();
+  document.body.classList.remove('fijo');
+  rollo.innerHTML = ''; actual = null;
+  if (alCerrar) { const f = alCerrar; alCerrar = null; setTimeout(f, 60); }
+  else if (devolver && devolver.isConnected) devolver.focus({preventScroll: true});
+}
+function cerrar(){ if (history.state && history.state.ficha) history.back(); else cerrarVista(); }
+addEventListener('popstate', () => {
+  const id = new URLSearchParams(location.search).get('propiedad');
+  if (ficha.open) cerrarVista();
+  else if (id) abrirPropiedad(propiedades.find(p => p.id === id), 0, false);
+});
+$('cerrarFicha').addEventListener('click', cerrar);
+ficha.addEventListener('cancel', e => { e.preventDefault(); cerrar(); });
+ficha.addEventListener('click', async e => {
+  if (e.target === ficha) return cerrar();
+  const f = e.target.closest('.flecha'), m = e.target.closest('[data-foto]');
+  if (f) return verFoto(foto + (f.classList.contains('sig') ? 1 : -1));
+  if (m) return verFoto(+m.dataset.foto);
+  if (e.target.id === 'fichaVisita') {
+    const texto = `Quiero visitar: ${tituloDe(actual)}${lugarDe(actual) ? ' (' + lugarDe(actual) + ')' : ''}.`, op = operacionDe(actual);
+    alCerrar = () => { motivo(op === 'arriendo' ? 'Arrendar' : 'Comprar'); $('cMensaje').value = texto; $('contacto').scrollIntoView(); };
+    return cerrar();
+  }
+  if (e.target.id === 'fichaCompartir') {
+    const url = enlaceDe(actual);
+    if (navigator.share) return navigator.share({title: tituloDe(actual), url}).catch(() => {});
+    try { await navigator.clipboard.writeText(url); $('notaCompartir').textContent = 'Enlace copiado'; }
+    catch { $('notaCompartir').textContent = url; }
+  }
+});
+ficha.addEventListener('keydown', e => {
+  if (!actual) return;
+  if (e.key === 'ArrowRight') verFoto(foto + 1);
+  if (e.key === 'ArrowLeft') verFoto(foto - 1);
+});
+deslizable(ficha, (e, dir) => { if (actual && e.target.closest('.visor')) verFoto(foto + dir); });
+
+/* ---------- Testimonios ----------
+   Solo testimonios reales, con permiso del cliente. La sección aparece sola al agregar el primero:
+   {texto: 'Lo que dijo el cliente', nombre: 'Nombre Apellido', detalle: 'Venta de casa en Ñuñoa'}, */
+const TESTIMONIOS = [
+];
+$('testimonios').hidden = !TESTIMONIOS.length;
+$('listaTestimonios').innerHTML = TESTIMONIOS.map(t => `<figure><blockquote>“${esc(t.texto)}”</blockquote><figcaption><b>${esc(t.nombre)}</b>${esc(t.detalle)}</figcaption></figure>`).join('');
+
+/* ---------- Guías ----------
+   Se muestran estas tres mientras no haya artículos publicados desde el panel. */
+let guias = [
+  {title: 'Qué revisar antes de comprar un terreno', resumen: 'Títulos, deslindes, agua y lo que se permite construir.', body: `Un terreno puede verse perfecto en la visita y aun así tener problemas que solo aparecen en los papeles. Esto es lo que conviene revisar antes de firmar o entregar dinero.
+
+Los títulos. Pide en el Conservador de Bienes Raíces el certificado de dominio vigente y el de hipotecas, gravámenes, interdicciones y prohibiciones. Confirman quién es el dueño y si la propiedad tiene deudas o restricciones inscritas. Un estudio de títulos hecho por un abogado revisa además la historia de la propiedad.
+
+Los deslindes. Compara las medidas de la escritura con lo que hay en terreno. Si los cercos no coinciden, un topógrafo puede aclararlo antes de que sea tu problema.
+
+Qué se puede construir. La Dirección de Obras Municipales entrega el certificado de informaciones previas, con las normas que se aplican al terreno. En suelo rural las reglas son distintas y más restrictivas, así que confirma tu proyecto antes de comprar.
+
+Agua, luz y alcantarillado. Pregunta por la factibilidad de cada servicio. En parcelas, revisa de dónde viene el agua, si los derechos están inscritos y si la solución sanitaria está autorizada.
+
+El acceso. Verifica que el camino sea público o que exista una servidumbre de paso inscrita.
+
+Las contribuciones. Con el rol de la propiedad puedes revisar si hay pagos pendientes.
+
+Esta guía es informativa y no reemplaza la revisión de un abogado para tu caso.`},
+  {title: 'Cómo se define el precio de tu casa', resumen: 'Qué mira una tasación y por qué el precio publicado no siempre es el de venta.', body: `El precio correcto no es el que uno quisiera ni el del vecino. Es el que un comprador real está dispuesto a pagar hoy por una casa como la tuya.
+
+La ubicación. Pesa la comuna, pero también la calle: el acceso a transporte, comercio y colegios, el ruido y la seguridad del entorno.
+
+Los metros. Se consideran por separado el terreno y lo construido. Importa que las ampliaciones estén regularizadas, porque pueden complicar el crédito hipotecario del comprador.
+
+El estado. Techo, instalaciones eléctricas, cañerías y humedad influyen más que la decoración.
+
+Las comparables. Se buscan propiedades parecidas en el mismo sector. Hay que recordar que los avisos muestran lo que se pide, no lo que finalmente se paga.
+
+El momento. Las condiciones de los créditos y la cantidad de casas en venta en la zona cambian cuánto demora una venta y cuánto se negocia.
+
+Publicar muy por sobre el mercado suele salir caro: el aviso envejece y después cuesta más recuperar el interés. Una tasación previa permite partir con un precio defendible.`},
+  {title: 'Contratos de arriendo: lo que debe quedar por escrito', resumen: 'Las cláusulas que evitan la mayoría de los conflictos.', body: `Un buen contrato protege a las dos partes. Estos son los puntos que conviene dejar claros desde el primer día.
+
+Quiénes firman. Los datos completos del arrendador, el arrendatario y el aval si lo hay. Conviene comprobar que quien arrienda es el dueño o tiene autorización para hacerlo.
+
+La renta. El monto, si está en pesos o en UF, la fecha de pago y cómo se reajusta.
+
+El plazo. Cuánto dura, si se renueva y con cuánta anticipación debe avisar quien quiera terminarlo.
+
+La garantía. El monto, qué puede descontarse y en qué plazo se devuelve.
+
+Los gastos. Quién paga gastos comunes, luz, agua, gas y contribuciones.
+
+Las reparaciones. Cuáles corresponden al dueño y cuáles a quien vive en la propiedad.
+
+El inventario. Un acta de entrega con fotos y con las lecturas de los medidores evita discusiones al momento de salir.
+
+Es recomendable firmar ante notario, y que cada parte guarde su copia. Esta guía es informativa y no reemplaza la asesoría legal para tu caso.`}
+];
+const MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+function fechaDe(g){
+  const d = g.createdAt && g.createdAt.toDate ? g.createdAt.toDate() : null;
+  return d ? `${d.getDate()} de ${MESES[d.getMonth()]} de ${d.getFullYear()}` : '';
+}
+function pintarGuias(){
+  $('listaGuias').innerHTML = guias.map((g, i) => {
+    const texto = String(g.body || ''), corto = g.resumen || (texto.length > 140 ? texto.slice(0, 140).trim() + '…' : texto);
+    return `<button class="guia${g.image ? ' con-foto' : ''}" type="button" data-guia="${i}">${g.image ? `<img src="${esc(g.image)}" alt="" loading="lazy">` : ''}<span><b>${esc(g.title)}</b><span>${esc(corto)}</span></span><em>Leer guía</em></button>`;
+  }).join('');
+}
+$('listaGuias').addEventListener('click', e => {
+  const b = e.target.closest('[data-guia]'); if (!b) return;
+  const g = guias[b.dataset.guia]; actual = null;
+  mostrar('lectura', `${g.image ? `<div class="visor"><img src="${esc(g.image)}" alt=""></div>` : ''}
+    <div class="ficha-cuerpo"><div><h2 id="fichaTitulo">${esc(g.title)}</h2>${fechaDe(g) ? `<p class="lugar">${fechaDe(g)}</p>` : ''}<p class="descripcion">${esc(g.body)}</p></div>
+    <div class="acciones"><a class="boton" href="${esc(linkWhatsApp(`Hola Claudia, leí la guía "${g.title}" y tengo una consulta.`))}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wsp"/></svg>Hacer una consulta</a></div></div>`);
+});
+pintarGuias();
+
+/* ---------- Formularios ---------- */
+let db = null;
+const FALLO = 'No se pudo enviar. Revisa tu conexión e intenta de nuevo, o escríbenos por WhatsApp al +56 9 2027 7931.';
+async function enviar(form, nota, coleccion, datos, listo){
+  const b = form.querySelector('[type=submit]');
+  b.disabled = true; nota.textContent = 'Enviando…';
+  try {
+    if (!db) throw new Error('sin conexión');
+    await db.collection(coleccion).add({...datos, createdAt: firebase.firestore.FieldValue.serverTimestamp()});
+    form.reset(); nota.textContent = listo;
+  } catch (err) { console.warn(err); nota.textContent = FALLO; }
+  b.disabled = false;
+}
+$('formPregunta').addEventListener('submit', e => {
+  e.preventDefault();
+  const q = $('pregunta').value.trim();
+  if (q) enviar(e.target, $('notaPregunta'), 'questions', {question: q, answer: null, published: false}, 'Pregunta enviada. La publicaremos cuando esté respondida.');
+});
+$('formContacto').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = $('cMensaje').value.trim(), n = $('cNombre').value.trim(), c = $('cContacto').value.trim();
+  if (!m || !n || !c) { $('notaContacto').textContent = 'Completa tu nombre, un teléfono o correo y el mensaje.'; return; }
+  enviar(e.target, $('notaContacto'), 'messages', {name: n, contact: c, comuna: $('cComuna').value.trim(),
+    message: `Quiere: ${e.target.elements.motivo.value}\n\n${m}`}, 'Consulta enviada. Claudia te contactará pronto.');
+});
+function motivo(v){ document.querySelectorAll('[name=motivo]').forEach(r => r.checked = r.value === v); }
+document.querySelectorAll('[data-motivo]').forEach(a => a.addEventListener('click', () => motivo(a.dataset.motivo)));
+
+/* ---------- Menú ---------- */
+function menu(abierto){ $('barra').classList.toggle('abierta', abierto); $('abrirMenu').setAttribute('aria-expanded', abierto); $('abrirMenu').textContent = abierto ? 'Cerrar' : 'Menú'; }
+$('abrirMenu').addEventListener('click', () => menu(!$('barra').classList.contains('abierta')));
+$('menu').addEventListener('click', e => { if (e.target.closest('a')) menu(false); });
+$('anio').textContent = new Date().getFullYear();
+
+/* ---------- Carga de datos ---------- */
+function listo(delPanel){
+  propiedades = [...delPanel, ...PROPIEDADES_FIJAS];
+  const razones = propiedades.map(precioDe).filter(x => x.uf && x.clp).map(x => x.clp / x.uf).sort((a, b) => a - b);
+  if (razones.length) valorUF = razones[razones.length >> 1];
+  cargando = false; pintar();
+  // Enlace directo a una propiedad
+  const id = new URLSearchParams(location.search).get('propiedad');
+  if (id && !ficha.open) {
+    const p = propiedades.find(x => x.id === id);
+    if (p) { history.replaceState(null, '', location.pathname); abrirPropiedad(p); }
+  }
+}
+pintar();
+// Si Firestore no responde pronto, se muestran las propiedades del código.
+const respaldo = setTimeout(() => { if (cargando) listo([]); }, 5000);
+try {
+  firebase.initializeApp({
     apiKey: "AIzaSyCiQlUOmzqfY-vY61aEv8HNjU0ETi2Dx0Y",
     authDomain: "daniel-tapia-abogado.firebaseapp.com",
     projectId: "daniel-tapia-abogado",
     storageBucket: "daniel-tapia-abogado.firebasestorage.app",
     messagingSenderId: "1067127690740",
     appId: "1:1067127690740:web:7489099722683e5d9a95a1"
-  };
-
-  const grid = document.getElementById('propGrid');
-  const resultsNote = document.getElementById('resultsNote');
-  let currentFilter = 'all';
-  let currentSearch = null;
-
-  // Venta o arriendo: el campo "operacion" (panel admin), el tipo si es
-  // "venta"/"arriendo", o se deduce del título/precio ("arriendo", "/ mes").
-  function operacionDe(p){
-    if (p.operacion) return p.operacion;
-    if (p.type === 'venta' || p.type === 'arriendo') return p.type;
-    return /arriend|\/\s*mes/i.test((p.title || '') + ' ' + (p.price || '')) ? 'arriendo' : 'venta';
-  }
-  // Un filtro de tipo también calza con la etiqueta: una propiedad tipo
-  // "terreno" con etiqueta "Parcela" aparece en Parcelas, "Local comercial"
-  // en Comerciales, etc.
-  function calzaTipo(p, tipo){
-    return p.type === tipo || (p.label || '').toLowerCase().includes(tipo);
-  }
-  function calzaFiltro(p, f){
-    if (f === 'all') return true;
-    if (f === 'venta' || f === 'arriendo') return operacionDe(p) === f;
-    return calzaTipo(p, f);
-  }
-  function sinTildes(t){ return String(t || '').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase(); }
-  function calzaBusqueda(p, b){
-    if (!b) return true;
-    if (b.op && operacionDe(p) !== b.op) return false;
-    if (b.type && !calzaTipo(p, b.type)) return false;
-    if (b.text && !sinTildes((p.loc || '') + ' ' + (p.title || '')).includes(sinTildes(b.text))) return false;
-    return true;
-  }
-  function fotosDe(p){ return (p.images && p.images.length) ? p.images : (p.img ? [p.img] : []); }
-  // "Av. Américo Vespucio 0100, Pudahuel, Región Metropolitana" → "Pudahuel"
-  function comunaDe(p){
-    const partes = String(p.loc || '').split(',').map(s => s.trim()).filter(s => s && !/regi[oó]n/i.test(s));
-    return partes.length ? partes[partes.length - 1] : '';
-  }
-
-  const ICO_LOC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
-  const ICO_CAM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
-  const ICO_FLECHA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-
-  function contarFiltros(){
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      const n = properties.filter(p => calzaFiltro(p, btn.dataset.filter)).length;
-      btn.querySelector('i').textContent = n;
-      btn.hidden = n === 0 && btn.dataset.filter !== 'all' && !btn.classList.contains('active');
-    });
-  }
-
-  function renderProps(filter){
-    if (filter) currentFilter = filter;
-    grid.innerHTML = '';
-    const lista = properties.filter(p => calzaFiltro(p, currentFilter) && calzaBusqueda(p, currentSearch));
-    if (currentSearch) {
-      resultsNote.innerHTML = lista.length
-        ? `${lista.length} propiedad(es) encontrada(s) · <a href="#propiedades" id="clearSearch">Ver todas</a>`
-        : `No encontramos propiedades con esa búsqueda · <a href="#propiedades" id="clearSearch">Ver todas</a>`;
-    } else {
-      resultsNote.textContent = '';
-    }
-    if (!lista.length) {
-      grid.innerHTML = '<div class="empty-grid">No hay propiedades en esta categoría por ahora. <a href="#contacto">Cuéntanos qué buscas</a> y te avisamos.</div>';
-    }
-    lista.forEach((p, i) => {
-      const idx = properties.indexOf(p);
-      const imgs = fotosDe(p);
-      const op = operacionDe(p);
-      const card = document.createElement('article');
-      card.className = 'prop-card';
-      card.dataset.idx = idx;
-      card.style.transitionDelay = Math.min(i * 70, 420) + 'ms';
-      const slides = imgs.map((src, k) => `<img src="${esc(src)}" class="prop-slide${k===0?' active':''}" alt="${esc(p.title)} - foto ${k+1}" ${k===0?'':'loading="lazy"'}>`).join('');
-      const dots = imgs.length > 1 ? `<div class="prop-dots">${imgs.slice(0, 8).map((_, k) => `<span class="prop-dot${k===0?' active':''}"></span>`).join('')}</div>` : '';
-      const flechas = imgs.length > 1 ? `<button class="prop-arrow prop-prev" type="button" aria-label="Foto anterior">‹</button><button class="prop-arrow prop-next" type="button" aria-label="Foto siguiente">›</button>` : '';
-      card.innerHTML = `
-        <div class="prop-img" data-index="0">
-          ${slides}
-          <div class="chips"><span class="chip op">${op === 'arriendo' ? 'Arriendo' : 'Venta'}</span>${p.label ? `<span class="chip">${esc(p.label)}</span>` : ''}</div>
-          ${imgs.length > 1 ? `<span class="fotos">${ICO_CAM}${imgs.length}</span>` : ''}
-          ${flechas}
-          ${dots}
-        </div>
-        <div class="prop-body">
-          <div class="prop-price">${esc(p.price)}</div>
-          <h3 class="prop-title">${esc(p.title)}</h3>
-          <div class="prop-loc">${ICO_LOC}<span>${esc(p.loc)}</span></div>
-          ${p.specs ? `<div class="prop-specs">${String(p.specs).split(' · ').map(s => `<span>${esc(s)}</span>`).join('')}</div>` : ''}
-          <div class="prop-foot">
-            <button class="prop-more" type="button">Ver ficha completa ${ICO_FLECHA}</button>
-            <a class="prop-wsp" href="${esc(linkWhatsApp(`Hola Claudia, me interesa la propiedad "${p.title}" (${p.loc}).`))}" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#ico-wsp"/></svg>Consultar</a>
-          </div>
-        </div>`;
-      grid.appendChild(card);
-      requestAnimationFrame(() => requestAnimationFrame(() => card.classList.add('visible')));
-    });
-    contarFiltros();
-  }
-
-  // Galería de las tarjetas: flechas, puntos y deslizar con el dedo.
-  function moverSlide(wrap, dir){
-    const slides = wrap.querySelectorAll('.prop-slide');
-    const dots = wrap.querySelectorAll('.prop-dot');
-    const count = slides.length;
-    if (count < 2) return;
-    let idx = parseInt(wrap.dataset.index, 10) || 0;
-    idx = (idx + dir + count) % count;
-    slides.forEach(s => s.classList.remove('active'));
-    dots.forEach(d => d.classList.remove('active'));
-    slides[idx].classList.add('active');
-    if (dots.length) dots[Math.min(idx, dots.length - 1)].classList.add('active');
-    wrap.dataset.index = idx;
-  }
-  function deslizable(el, alMover){
-    let x0 = null;
-    el.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive:true});
-    el.addEventListener('touchend', e => {
-      if (x0 === null) return;
-      const dx = e.changedTouches[0].clientX - x0;
-      if (Math.abs(dx) > 40) alMover(e, dx < 0 ? 1 : -1);
-      x0 = null;
-    });
-  }
-
-  let tocoDeslizar = false;
-  deslizable(grid, (e, dir) => {
-    const wrap = e.target.closest('.prop-img');
-    if (wrap) { moverSlide(wrap, dir); tocoDeslizar = true; setTimeout(() => tocoDeslizar = false, 350); }
   });
-  grid.addEventListener('click', (e) => {
-    const arrow = e.target.closest('.prop-arrow');
-    if (arrow) { moverSlide(arrow.closest('.prop-img'), arrow.classList.contains('prop-next') ? 1 : -1); return; }
-    if (e.target.closest('.prop-wsp')) return;
-    if (tocoDeslizar) return;
-    const card = e.target.closest('.prop-card');
-    if (card && (e.target.closest('.prop-more') || e.target.closest('.prop-img'))) {
-      openPropertyModal(properties[parseInt(card.dataset.idx, 10)]);
-    }
-  });
-
-  // Buscador del hero: filtra el portafolio y baja hasta los resultados.
-  document.getElementById('searchForm').addEventListener('submit', (e) => {
-    e.preventDefault();
-    currentSearch = {
-      op: document.getElementById('searchOp').value,
-      type: document.getElementById('searchType').value,
-      text: document.getElementById('searchText').value.trim()
-    };
-    if (!currentSearch.op && !currentSearch.type && !currentSearch.text) currentSearch = null;
-    document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b.dataset.filter === 'all'));
-    renderProps('all');
-    document.getElementById('propiedades').scrollIntoView({behavior:'smooth'});
-  });
-  resultsNote.addEventListener('click', (e) => {
-    if (e.target.id !== 'clearSearch') return;
-    currentSearch = null;
-    document.getElementById('searchForm').reset();
-    renderProps('all');
-  });
-
-  document.querySelectorAll('.filter-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      renderProps(btn.dataset.filter);
-    });
-  });
-
-  // Ficha de la propiedad (ventana emergente)
-  const propModal = document.getElementById('propModal');
-  const modalGallery = document.getElementById('modalGallery');
-  const modalPrice = document.getElementById('modalPrice');
-  const modalTitle = document.getElementById('modalTitle');
-  const modalLoc = document.getElementById('modalLoc');
-  const modalTable = document.getElementById('modalTable');
-  const modalDesc = document.getElementById('modalDesc');
-  const fichaTitulo = document.getElementById('fichaTitulo');
-  let modalIdx = 0;
-  let ultimoFoco = null;
-
-  // La ficha abierta ocupa un paso en el historial: el botón "atrás" del
-  // celular la cierra en vez de salir de la página.
-  let fichaEnHistorial = false;
-  let alCerrar = null;
-  function abrirModal(){
-    ultimoFoco = document.activeElement;
-    if (!fichaEnHistorial) { history.pushState({ficha: true}, ''); fichaEnHistorial = true; }
-    propModal.classList.add('open');
-    document.body.style.overflow = 'hidden';
-    propModal.querySelector('.modal-box').scrollTop = 0;
-    document.getElementById('modalClose').focus({preventScroll:true});
-  }
-  function galeriaModal(imgs, alt){
-    modalIdx = 0;
-    modalGallery.innerHTML = imgs.map((src, i) => `<img src="${esc(src)}" class="${i===0?'active':''}" alt="${esc(alt)} - foto ${i+1}" ${i===0?'':'loading="lazy"'}>`).join('') +
-      (imgs.length > 1 ? `<button class="modal-arrow m-prev" type="button" aria-label="Foto anterior">‹</button><button class="modal-arrow m-next" type="button" aria-label="Foto siguiente">›</button><span class="modal-count" id="modalCount">1 / ${imgs.length}</span>` : '');
-    modalGallery.style.display = imgs.length ? '' : 'none';
-  }
-  function openPropertyModal(p){
-    if (!p) return;
-    galeriaModal(fotosDe(p), p.title);
-    modalTable.style.display = '';
-    fichaTitulo.textContent = 'Ficha técnica';
-    document.getElementById('modalDescLabel').textContent = 'Descripción';
-    modalPrice.textContent = p.price || '';
-    modalTitle.textContent = p.title || '';
-    modalLoc.textContent = p.loc || '';
-    modalTable.innerHTML = `<tr><td>Operación</td><td>${operacionDe(p) === 'arriendo' ? 'Arriendo' : 'Venta'}</td></tr>` + ((p.details || []).map(d => {
-      // Soporta ambos formatos: [clave, valor] (propiedades del código)
-      // y {key, value} (propiedades reales guardadas desde el panel admin).
-      const k = Array.isArray(d) ? d[0] : d.key;
-      const v = Array.isArray(d) ? d[1] : d.value;
-      return `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`;
-    }).join('')
-      || String(p.specs || '').split(' · ').filter(Boolean).map(s => `<tr><td colspan="2">${esc(s)}</td></tr>`).join(''));
-    modalDesc.textContent = p.description || 'Descripción disponible próximamente. Contáctanos para más información sobre esta propiedad.';
-    document.getElementById('modalWsp').href = linkWhatsApp(`Hola Claudia, me interesa la propiedad "${p.title}" (${p.loc}). ¿Podemos coordinar una visita?`);
-    abrirModal();
-  }
-  function cerrarFicha(){
-    propModal.classList.remove('open');
-    document.body.style.overflow = '';
-    if (alCerrar) { const f = alCerrar; alCerrar = null; setTimeout(f, 60); }  // después de que el navegador restaure el scroll
-    else if (ultimoFoco && ultimoFoco.focus) ultimoFoco.focus({preventScroll:true});
-  }
-  function closePropertyModal(){
-    if (fichaEnHistorial) { fichaEnHistorial = false; history.back(); }  // popstate la cierra
-    else cerrarFicha();
-  }
-  window.addEventListener('popstate', () => {
-    fichaEnHistorial = false;
-    if (propModal.classList.contains('open')) cerrarFicha();
-  });
-  function moverModal(dir){
-    const slides = modalGallery.querySelectorAll('img');
-    const count = slides.length;
-    if (count < 2) return;
-    modalIdx = (modalIdx + dir + count) % count;
-    slides.forEach(s => s.classList.remove('active'));
-    slides[modalIdx].classList.add('active');
-    const c = document.getElementById('modalCount');
-    if (c) c.textContent = `${modalIdx + 1} / ${count}`;
-  }
-
-  document.getElementById('modalClose').addEventListener('click', closePropertyModal);
-  document.getElementById('modalContact').addEventListener('click', (e) => {
-    e.preventDefault();
-    alCerrar = () => document.getElementById('contacto').scrollIntoView({behavior: 'smooth'});
-    closePropertyModal();
-  });
-  document.addEventListener('keydown', (e) => {
-    if (!propModal.classList.contains('open')) return;
-    if (e.key === 'Escape') closePropertyModal();
-    if (e.key === 'ArrowRight') moverModal(1);
-    if (e.key === 'ArrowLeft') moverModal(-1);
-  });
-  propModal.addEventListener('click', (e) => { if (e.target === propModal) closePropertyModal(); });
-  modalGallery.addEventListener('click', (e) => {
-    const arrow = e.target.closest('.modal-arrow');
-    if (arrow) moverModal(arrow.classList.contains('m-next') ? 1 : -1);
-  });
-  deslizable(modalGallery, (e, dir) => moverModal(dir));
-
-  // Blog: las entradas publicadas desde el panel (colección "posts") reemplazan
-  // a los 3 artículos de ejemplo. Si todavía no hay ninguna, quedan los de ejemplo.
-  const blogGrid = document.getElementById('blogGrid');
-  let blogPosts = [];
-  const MESES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
-  function fechaPost(p){
-    const d = p.createdAt && p.createdAt.toDate ? p.createdAt.toDate() : null;
-    return d ? `${d.getDate()} ${MESES[d.getMonth()]} ${d.getFullYear()}` : '';
-  }
-  function loadBlog(){
-    if (!window.firebaseDb) return;
-    window.firebaseDb.collection('posts').orderBy('createdAt', 'desc').limit(6).get()
-      .then(snap => {
-        if (snap.empty) return;
-        blogPosts = snap.docs.map(d => d.data());
-        blogGrid.innerHTML = blogPosts.map((p, i) => {
-          const texto = String(p.body || '');
-          const resumen = texto.length > 140 ? texto.slice(0, 140).trim() + '…' : texto;
-          const minutos = Math.max(1, Math.round(texto.split(/\s+/).length / 200));
-          return `
-            <article class="blog-card is-link" data-post="${i}" tabindex="0" role="button" aria-label="Leer: ${esc(p.title)}">
-              ${p.image ? `<div class="blog-img"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy"></div>` : ''}
-              <div class="blog-body">
-                <span class="blog-tag">Artículo</span>
-                <h3>${esc(p.title)}</h3>
-                <p>${esc(resumen)}</p>
-                <span class="blog-date">${esc(fechaPost(p))}${fechaPost(p) ? ' · ' : ''}${minutos} min de lectura</span>
-              </div>
-            </article>`;
-        }).join('');
-      })
-      .catch(err => console.warn('No se pudieron cargar las entradas del blog:', err.message));
-  }
-  function openPostModal(p){
-    if (!p) return;
-    galeriaModal(p.image ? [p.image] : [], p.title);
-    modalPrice.textContent = p.title || '';
-    modalTitle.textContent = fechaPost(p);
-    modalLoc.textContent = '';
-    modalTable.innerHTML = '';
-    modalTable.style.display = 'none';
-    fichaTitulo.textContent = '¿Tienes dudas?';
-    document.getElementById('modalDescLabel').textContent = 'Artículo';
-    modalDesc.textContent = p.body || '';
-    document.getElementById('modalWsp').href = linkWhatsApp(`Hola Claudia, leí el artículo "${p.title}" y tengo una consulta.`);
-    abrirModal();
-  }
-  blogGrid.addEventListener('click', (e) => {
-    const card = e.target.closest('[data-post]');
-    if (card) openPostModal(blogPosts[+card.dataset.post]);
-  });
-  blogGrid.addEventListener('keydown', (e) => {
-    const card = e.target.closest('[data-post]');
-    if (card && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openPostModal(blogPosts[+card.dataset.post]); }
-  });
-
-  // Preguntas públicas — conectado a Firestore
-  const qaForm = document.getElementById('qaForm');
-  const qaList = document.getElementById('qaList');
-  const qaInput = document.getElementById('qaInput');
-
-  function renderQuestion(q) {
-    const item = document.createElement('div');
-    item.className = 'qa-item';
-    item.innerHTML = `<div class="qa-q">${esc(q.question)}</div>` +
-      (q.answer ? `<div class="qa-a">${esc(q.answer)}</div><span class="qa-status">Respondida ✓</span>` : `<span class="qa-status">Pendiente de respuesta</span>`);
-    return item;
-  }
-  function loadQuestions() {
-    if (!window.firebaseDb) return;
-    window.firebaseDb.collection('questions').where('published', '==', true).limit(50).get()
-      .then(snap => {
-        qaList.innerHTML = '';
-        if (snap.empty) {
-          qaList.innerHTML = '<div class="qa-empty">Todavía no hay preguntas publicadas. ¡Sé el primero!</div>';
-          return;
-        }
-        const docs = snap.docs.map(d => d.data()).sort((a, b) => {
-          const ta = a.createdAt && a.createdAt.toMillis ? a.createdAt.toMillis() : 0;
-          const tb = b.createdAt && b.createdAt.toMillis ? b.createdAt.toMillis() : 0;
-          return tb - ta;
-        });
-        docs.forEach(q => qaList.appendChild(renderQuestion(q)));
-      })
-      .catch(err => {
-        console.warn('No se pudieron cargar las preguntas:', err.message);
-        qaList.innerHTML = '';
-      });
-  }
-  qaForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const value = qaInput.value.trim();
-    if (!value || !window.firebaseDb) return;
-    const btn = qaForm.querySelector('button');
-    btn.disabled = true;
-    window.firebaseDb.collection('questions').add({
-      question: value,
-      answer: null,
-      published: false,
-      createdAt: firebase.firestore.FieldValue.serverTimestamp()
-    }).then(() => {
-      qaInput.value = '';
-      qaForm.insertAdjacentHTML('afterend', '<p id="qaSentNote" class="qa-note">✓ Tu pregunta fue enviada y se publicará una vez que sea revisada.</p>');
-      setTimeout(() => { const n = document.getElementById('qaSentNote'); if (n) n.remove(); }, 6000);
-    }).catch(err => {
-      alert('No se pudo enviar tu pregunta, intenta nuevamente. (' + err.message + ')');
-    }).finally(() => {
-      btn.disabled = false;
-    });
-  });
-
-  // Formulario de contacto — conectado a Firestore
-  const contactForm = document.getElementById('contactForm');
-  contactForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    if (!window.firebaseDb) return;
-    const btn = contactForm.querySelector('button');
-    const statusEl = document.getElementById('contactStatus');
-    btn.disabled = true;
-    statusEl.textContent = 'Enviando…';
-    window.firebaseDb.collection('messages').add({
-      name: document.getElementById('contactName').value.trim(),
-      contact: document.getElementById('contactInfo').value.trim(),
-      comuna: document.getElementById('contactComuna').value.trim(),
-      message: document.getElementById('contactMessage').value.trim(),
-      createdAt: firebase.firestore.FieldValue.serverTimestamp()
-    }).then(() => {
-      contactForm.reset();
-      statusEl.textContent = '';
-      document.getElementById('contactNote').style.display = 'block';
-    }).catch(err => {
-      statusEl.textContent = 'No se pudo enviar, intenta nuevamente.';
-      console.error(err);
-    }).finally(() => {
-      btn.disabled = false;
-    });
-  });
-
-  const reducirMov = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  // Todo lo que depende de la lista de propiedades.
-  function actualizarTodo(){
-    renderProps();
-  }
-  actualizarTodo();
-
-  // Conexión con Firebase: propiedades publicadas desde el panel, foto
-  // principal, preguntas y blog. Si no hay conexión, quedan las del código.
-  try {
-    firebase.initializeApp(firebaseConfig);
-    const db = firebase.firestore();
-    window.firebaseDb = db;
-
-    db.collection('properties').orderBy('createdAt', 'desc').get()
-      .then(snap => {
-        const realProperties = snap.docs.map(doc => doc.data());
-        // Las propiedades del panel se muestran primero; las 4 del código quedan al final.
-        properties = [...realProperties, ...properties];
-        actualizarTodo();
-      })
-      .catch(err => console.warn('No se pudieron cargar propiedades desde Firestore, se muestran solo las del código:', err.message));
-
-    // Foto principal (hero): si se configuró una desde el panel admin, se usa esa.
-    db.collection('settings').doc('site').get()
-      .then(doc => {
-        if (doc.exists) {
-          const data = doc.data();
-          if (data.heroImage) document.getElementById('heroImg').src = data.heroImage;
-          if (data.heroCaption) document.getElementById('heroCaption').textContent = data.heroCaption;
-        }
-      })
-      .catch(err => console.warn('No se pudo cargar la foto principal personalizada:', err.message));
-
-    loadQuestions();
-    loadBlog();
-  } catch (err) {
-    console.warn('Firebase no se pudo inicializar:', err.message);
-    qaList.innerHTML = '';
-  }
-
-  // Aparición al hacer scroll + conteo de las cifras.
-  function contar(el){
-    const fin = +el.dataset.valor, suf = el.dataset.sufijo || '';
-    if (!fin || reducirMov) return;
-    const t0 = performance.now(), dur = 1400;
-    (function paso(ahora){
-      const k = Math.min(1, (ahora - t0) / dur), v = Math.round(fin * (1 - Math.pow(1 - k, 3)));
-      el.innerHTML = v + (suf ? `<sup>${suf}</sup>` : '');
-      if (k < 1) requestAnimationFrame(paso);
-    })(t0);
-  }
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add('visible');
-      const n = entry.target.querySelector('.stat-num');
-      if (n) contar(n);
-      io.unobserve(entry.target);
-    });
-  }, {threshold: .15});
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  db = firebase.firestore();
+  db.collection('properties').orderBy('createdAt', 'desc').get()
+    .then(s => { clearTimeout(respaldo); listo(s.docs.map(d => ({...d.data(), id: d.id}))); })
+    .catch(err => { console.warn('Propiedades:', err.message); clearTimeout(respaldo); if (cargando) listo([]); });
+  // Foto y texto de portada configurados en el panel
+  db.collection('settings').doc('site').get().then(d => {
+    const s = d.exists ? d.data() : {};
+    if (s.heroImage) { $('fotoPortada').src = s.heroImage; $('textoPortada').textContent = s.heroCaption || ''; }
+    else if (s.heroCaption) $('textoPortada').textContent = s.heroCaption;
+  }).catch(err => console.warn('Portada:', err.message));
+  db.collection('questions').where('published', '==', true).limit(50).get().then(s => {
+    const ms = q => q.createdAt && q.createdAt.toMillis ? q.createdAt.toMillis() : 0;
+    $('respuestas').innerHTML = s.docs.map(d => d.data()).filter(q => q.answer).sort((a, b) => ms(b) - ms(a))
+      .map(q => `<details><summary>${esc(q.question)}</summary><p>${esc(q.answer)}</p></details>`).join('');
+  }).catch(err => console.warn('Preguntas:', err.message));
+  db.collection('posts').orderBy('createdAt', 'desc').limit(6).get()
+    .then(s => { if (!s.empty) { guias = s.docs.map(d => d.data()); pintarGuias(); } })
+    .catch(err => console.warn('Guías:', err.message));
+} catch (err) {
+  console.warn('Firebase:', err.message); clearTimeout(respaldo); listo([]);
+}
 </script>
-
 </body>
 </html>

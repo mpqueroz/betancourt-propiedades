@@ -11,6 +11,16 @@
 - Los avisos, artículos y fotos que se suben desde el panel viven en
   Firestore/Storage: publicar la página no los borra.
 
+## Cómo cargar un aviso para que se vea bien
+
+- **Precio:** pon la UF y los pesos, por ejemplo `UF 11.300 ($461.858.685)`.
+  La página destaca el valor redondo y muestra el otro como aproximado.
+- **Ubicación:** termina con la comuna, por ejemplo `Claudio Gay 2299, Santiago`.
+  Sin comuna, el aviso no aparece al filtrar por comuna.
+- **Características:** sepáralas con `·` o `•`.
+- **Foto 1:** es la portada del aviso. Conviene que sea horizontal y luminosa.
+- Cada propiedad tiene su propio enlace: ábrela y usa "Compartir".
+
 ## Qué hay en esta carpeta
 
 - `public/index.html` — tu sitio público, ya liviano (52 KB) y conectado a Firestore.
