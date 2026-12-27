@@ -394,14 +394,10 @@ dialog.lectura{width:min(800px,calc(100vw - 48px))}
   </div>
 </section>
 
-<section class="seccion testimonios" id="testimonios">
+<section class="seccion testimonios" id="testimonios" hidden>
   <div class="ancho">
     <h2>Lo que dicen sus clientes</h2>
-    <div class="tres">
-      <figure><blockquote>“Vendimos un terreno familiar que llevaba años parado. Nos explicaron cada paso y el proceso fue mucho más rápido de lo que esperábamos.”</blockquote><figcaption><b>Marcela Pinto</b>Venta de terreno en Til Til</figcaption></figure>
-      <figure><blockquote>“Buscábamos arriendo para nuestra familia y en dos semanas ya estábamos firmando. Muy atentos y transparentes con los costos.”</blockquote><figcaption><b>Rodrigo Fuentes</b>Arriendo de casa en Peñalolén</figcaption></figure>
-      <figure><blockquote>“Profesionalismo desde la tasación hasta la notaría. Se nota la experiencia de quince años en cómo manejan cada detalle.”</blockquote><figcaption><b>Camila Soto</b>Compra de casa en Chicureo</figcaption></figure>
-    </div>
+    <div class="tres" id="listaTestimonios"></div>
   </div>
 </section>
 
@@ -823,6 +819,14 @@ ficha.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') verFoto(foto - 1);
 });
 deslizable(ficha, (e, dir) => { if (actual && e.target.closest('.visor')) verFoto(foto + dir); });
+
+/* ---------- Testimonios ----------
+   Solo testimonios reales, con permiso del cliente. La sección aparece sola al agregar el primero:
+   {texto: 'Lo que dijo el cliente', nombre: 'Nombre Apellido', detalle: 'Venta de casa en Ñuñoa'}, */
+const TESTIMONIOS = [
+];
+$('testimonios').hidden = !TESTIMONIOS.length;
+$('listaTestimonios').innerHTML = TESTIMONIOS.map(t => `<figure><blockquote>“${esc(t.texto)}”</blockquote><figcaption><b>${esc(t.nombre)}</b>${esc(t.detalle)}</figcaption></figure>`).join('');
 
 /* ---------- Guías ----------
    Se muestran estas tres mientras no haya artículos publicados desde el panel. */
